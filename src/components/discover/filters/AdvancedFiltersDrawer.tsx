@@ -34,7 +34,13 @@ import {
   pickAdvanced,
   VIEWS_OPTIONS,
 } from "@/lib/utils/creatorFilters";
-import { ChipRow, FacetList, FilterGroup, SubLabel, toggleValue } from "./FilterControls";
+import {
+  ChipRow,
+  FacetList,
+  FilterGroup,
+  SubLabel,
+  toggleValue,
+} from "./FilterControls";
 
 interface AdvancedFiltersDrawerProps {
   open: boolean;
@@ -49,7 +55,14 @@ const EMPTY = pickAdvanced(DEFAULT_FILTERS);
 const values = (list?: { value: string }[]) => (list || []).map((o) => o.value);
 
 /** Right-side drawer; edits are staged locally and applied together. */
-const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, onClose }: AdvancedFiltersDrawerProps) => {
+const AdvancedFiltersDrawer = ({
+  open,
+  value,
+  options,
+  optionsLoading,
+  onApply,
+  onClose,
+}: AdvancedFiltersDrawerProps) => {
   const [draft, setDraft] = useState<AdvancedFilters>(value);
   const [mounted, setMounted] = useState(false);
   const { costs, balance } = useAppSelector((s) => s.credits);
@@ -72,7 +85,10 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
     };
   }, [open, onClose]);
 
-  const set = <K extends keyof AdvancedFilters>(key: K, v: AdvancedFilters[K]) => setDraft((d) => ({ ...d, [key]: v }));
+  const set = <K extends keyof AdvancedFilters>(
+    key: K,
+    v: AdvancedFilters[K],
+  ) => setDraft((d) => ({ ...d, [key]: v }));
   const loading = optionsLoading && !options;
   const draftCount = countAdvancedFilters(draft);
   const dirty = JSON.stringify(draft) !== JSON.stringify(value);
@@ -90,8 +106,16 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
 
   // Portal to <body> so page layout (spacing, transforms) can't offset the fixed overlay.
   return createPortal(
-    <div className="fixed inset-0 z-[60]" role="dialog" aria-modal="true" aria-label="Advanced filters">
-      <div className="absolute inset-0 animate-fade-in bg-charcoal/40 backdrop-blur-[2px]" onClick={onClose} />
+    <div
+      className="fixed inset-0 z-[60]"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Advanced filters"
+    >
+      <div
+        className="absolute inset-0 animate-fade-in bg-charcoal/40 backdrop-blur-[2px]"
+        onClick={onClose}
+      />
       <aside className="absolute inset-y-0 right-0 flex w-full max-w-[440px] animate-slide-in flex-col bg-cream shadow-2xl">
         <div className="flex shrink-0 items-center justify-between border-b border-sand-200/70 bg-white px-6 py-5">
           <div className="flex items-center gap-3">
@@ -99,9 +123,13 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
               <SlidersHorizontal size={20} weight="duotone" />
             </span>
             <div>
-              <p className="text-[16px] font-bold tracking-tight text-charcoal">Advanced filters</p>
+              <p className="text-[16px] font-bold tracking-tight text-charcoal">
+                Advanced filters
+              </p>
               <p className="text-xs text-charcoal-400">
-                {draftCount ? `${draftCount} selected` : "Narrow down by audience, content and contact"}
+                {draftCount
+                  ? `${draftCount} selected`
+                  : "Narrow down by audience, content and contact"}
               </p>
             </div>
           </div>
@@ -115,7 +143,12 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
         </div>
 
         <div className="scrollbar-thin flex-1 overflow-y-auto px-6">
-          <FilterGroup title="Niche" icon={<Tag size={16} weight="fill" />} count={draft.niches.length} defaultOpen>
+          <FilterGroup
+            title="Niche"
+            icon={<Tag size={16} weight="fill" />}
+            count={draft.niches.length}
+            defaultOpen
+          >
             <FacetList
               options={nicheOptions}
               selected={draft.niches}
@@ -127,7 +160,11 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
             />
           </FilterGroup>
 
-          <FilterGroup title="Gender" icon={<GenderIntersex size={16} weight="fill" />} count={draft.genders.length}>
+          <FilterGroup
+            title="Gender"
+            icon={<GenderIntersex size={16} weight="fill" />}
+            count={draft.genders.length}
+          >
             <div className="grid grid-cols-2 gap-1.5">
               {GENDER_OPTIONS.map((g) => {
                 const on = draft.genders.includes(g.value);
@@ -135,7 +172,9 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
                   <button
                     key={g.value}
                     type="button"
-                    onClick={() => set("genders", toggleValue(draft.genders, g.value))}
+                    onClick={() =>
+                      set("genders", toggleValue(draft.genders, g.value))
+                    }
                     className={cn(
                       "rounded-xl border bg-white px-3 py-2 text-left text-[12.5px] font-semibold transition-all",
                       on
@@ -189,7 +228,9 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
             <FacetList
               options={values(options?.languages)}
               selected={draft.languages}
-              onToggle={(v) => set("languages", toggleValue(draft.languages, v))}
+              onToggle={(v) =>
+                set("languages", toggleValue(draft.languages, v))
+              }
               loading={loading}
               placeholder="Search languages…"
             />
@@ -204,7 +245,9 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
               <div className="mb-2 flex items-center justify-between text-[12.5px]">
                 <span className="text-charcoal-400">Minimum</span>
                 <span className="rounded-lg bg-white px-2 py-1 font-bold text-charcoal">
-                  {draft.minEngagement > 0 ? `≥ ${draft.minEngagement}%` : "Any"}
+                  {draft.minEngagement > 0
+                    ? `≥ ${draft.minEngagement}%`
+                    : "Any"}
                 </span>
               </div>
               <input
@@ -215,7 +258,9 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
                 value={draft.minEngagement}
                 onChange={(e) => set("minEngagement", Number(e.target.value))}
                 className="w-full cursor-pointer"
-                style={{ ["--fill" as string]: `${(draft.minEngagement / 15) * 100}%` }}
+                style={{
+                  ["--fill" as string]: `${(draft.minEngagement / 15) * 100}%`,
+                }}
                 aria-label="Minimum engagement rate"
               />
               <div className="mt-1 flex justify-between text-[10.5px] font-medium text-charcoal-300">
@@ -225,15 +270,31 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
             </div>
           </FilterGroup>
 
-          <FilterGroup title="Avg. likes" icon={<Heart size={16} weight="fill" />} count={draft.minAvgLikes != null ? 1 : 0}>
-            <ChipRow options={LIKES_OPTIONS} value={draft.minAvgLikes} onChange={(v) => set("minAvgLikes", v)} />
-          </FilterGroup>
-
-          <FilterGroup title="Avg. views" icon={<Eye size={16} weight="fill" />} count={draft.minAvgViews != null ? 1 : 0}>
-            <ChipRow options={VIEWS_OPTIONS} value={draft.minAvgViews} onChange={(v) => set("minAvgViews", v)} />
+          <FilterGroup
+            title="Avg. likes"
+            icon={<Heart size={16} weight="fill" />}
+            count={draft.minAvgLikes != null ? 1 : 0}
+          >
+            <ChipRow
+              options={LIKES_OPTIONS}
+              value={draft.minAvgLikes}
+              onChange={(v) => set("minAvgLikes", v)}
+            />
           </FilterGroup>
 
           <FilterGroup
+            title="Avg. views"
+            icon={<Eye size={16} weight="fill" />}
+            count={draft.minAvgViews != null ? 1 : 0}
+          >
+            <ChipRow
+              options={VIEWS_OPTIONS}
+              value={draft.minAvgViews}
+              onChange={(v) => set("minAvgViews", v)}
+            />
+          </FilterGroup>
+
+          {/* <FilterGroup
             title="Posting frequency"
             icon={<Repeat size={16} weight="fill" />}
             count={draft.minPostingFrequency != null ? 1 : 0}
@@ -243,7 +304,7 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
               value={draft.minPostingFrequency}
               onChange={(v) => set("minPostingFrequency", v)}
             />
-          </FilterGroup>
+          </FilterGroup> */}
 
           <FilterGroup
             title="Contact details"
@@ -261,7 +322,9 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
                 checked={draft.hasPhone}
                 onChange={(v) => set("hasPhone", v)}
                 label="Has phone"
-                icon={<Phone size={18} weight="duotone" className="text-coral" />}
+                icon={
+                  <Phone size={18} weight="duotone" className="text-coral" />
+                }
               />
             </div>
           </FilterGroup>
@@ -270,13 +333,17 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
         <div className="shrink-0 border-t border-sand-200/70 bg-white px-6 pb-4 pt-3.5">
           <div className="mb-3 flex items-center justify-between gap-3 text-[12px]">
             <span className="text-charcoal-400">
-              <span className="font-semibold text-charcoal">{creditLabel(costs.advancedFilter)}</span> per search ·
-              re-runs free for 24h
+              <span className="font-semibold text-charcoal">
+                {creditLabel(costs.advancedFilter)}
+              </span>{" "}
+              per search · re-runs free for 24h
             </span>
             <span
               className={cn(
                 "inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 font-semibold",
-                balance < costs.advancedFilter ? "bg-coral-50 text-coral-700" : "bg-sand-100 text-charcoal-500",
+                balance < costs.advancedFilter
+                  ? "bg-coral-50 text-coral-700"
+                  : "bg-sand-100 text-charcoal-500",
               )}
             >
               <Coins size={13} weight="fill" className="text-tangerine" />
@@ -299,7 +366,11 @@ const AdvancedFiltersDrawer = ({ open, value, options, optionsLoading, onApply, 
                 onClose();
               }}
             >
-              {dirty ? (draftCount ? `Apply ${draftCount} filter${draftCount === 1 ? "" : "s"}` : "Apply") : "Done"}
+              {dirty
+                ? draftCount
+                  ? `Apply ${draftCount} filter${draftCount === 1 ? "" : "s"}`
+                  : "Apply"
+                : "Done"}
               {dirty && draftCount > 0 && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-white/20 px-2 py-0.5 text-[11.5px] font-bold">
                   <Coins size={12} weight="fill" />

@@ -580,14 +580,14 @@ const CreatorDrawer = ({
                       label: "Languages",
                       value: languages.map(titleCase).join(", ") || "—",
                     },
-                    {
-                      icon: <Repeat size={17} weight="duotone" />,
-                      label: "Posting frequency",
-                      value:
-                        data.postingFrequency != null
-                          ? String(data.postingFrequency)
-                          : "—",
-                    },
+                    // {
+                    //   icon: <Repeat size={17} weight="duotone" />,
+                    //   label: "Posting frequency",
+                    //   value:
+                    //     data.postingFrequency != null
+                    //       ? String(data.postingFrequency)
+                    //       : "—",
+                    // },
                   ].map((row) => (
                     <div
                       key={row.label}
