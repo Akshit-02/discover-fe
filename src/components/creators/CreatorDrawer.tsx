@@ -6,21 +6,27 @@ import { ReactNode, useCallback, useEffect, useRef, useState } from "react";
 import {
   ArrowSquareOut,
   Check,
+  Clock,
   Copy,
+  CurrencyInr,
   EnvelopeSimple,
   Eye,
+  FilmSlate,
   GenderIntersex,
   Handshake,
   Heart,
+  ImageSquare,
   ImagesSquare,
   Lightning,
   LockSimple,
   MapPin,
+  Megaphone,
   Phone,
   Repeat,
   SealCheck,
   Translate,
   UsersThree,
+  VideoCamera,
   X,
 } from "@phosphor-icons/react";
 import CreatorAvatar from "@/components/creators/CreatorAvatar";
@@ -56,19 +62,81 @@ import AddToListButton from "@/components/lists/AddToListButton";
 const Section = ({
   title,
   icon,
+  badge,
   children,
 }: {
   title: string;
   icon: ReactNode;
+  badge?: ReactNode;
   children: ReactNode;
 }) => (
   <section className="space-y-3">
     <h3 className="flex items-center gap-2 text-[11.5px] font-bold uppercase tracking-[0.12em] text-charcoal-400">
       {icon}
       {title}
+      {badge}
     </h3>
     {children}
   </section>
+);
+
+const ComingSoonBadge = () => (
+  <span className="ml-auto inline-flex items-center gap-1 rounded-full bg-tangerine/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.08em] text-tangerine-600">
+    <Clock size={11} weight="fill" />
+    Coming soon
+  </span>
+);
+
+const RATE_CARD = [
+  { icon: <FilmSlate size={17} weight="duotone" />, label: "Reel" },
+  { icon: <ImageSquare size={17} weight="duotone" />, label: "Story" },
+  { icon: <VideoCamera size={17} weight="duotone" />, label: "Short video" },
+  { icon: <Megaphone size={17} weight="duotone" />, label: "Long video" },
+];
+
+const COLLAB_TYPES = [
+  "Paid partnership",
+  "Barter / gifting",
+  "Brand ambassador",
+  "Affiliate",
+];
+
+/** Rate card + collaboration types: previewed dimmed until the data lands. */
+const ComingSoonSection = () => (
+  <Section
+    title="Rate card & collaborations"
+    icon={<CurrencyInr size={15} weight="fill" className="text-coral" />}
+    badge={<ComingSoonBadge />}
+  >
+    <div
+      aria-hidden
+      className="pointer-events-none select-none space-y-2.5 opacity-50 blur-[0.4px]"
+    >
+      <div className="divide-y divide-sand-100 rounded-2xl border border-sand-100 bg-white">
+        {RATE_CARD.map((row) => (
+          <div key={row.label} className="flex items-center gap-3 px-4 py-3">
+            <span className="text-charcoal-300">{row.icon}</span>
+            <span className="text-[13px] text-charcoal-400">{row.label}</span>
+            <span className="ml-auto inline-flex items-center gap-1 text-[13.5px] font-semibold text-charcoal-300">
+              <CurrencyInr size={13} weight="bold" />
+              ••,•••
+            </span>
+          </div>
+        ))}
+      </div>
+      <div className="flex flex-wrap gap-1.5">
+        {COLLAB_TYPES.map((c) => (
+          <Badge key={c} tone="outline">
+            {c}
+          </Badge>
+        ))}
+      </div>
+    </div>
+    <p className="text-[12px] font-medium text-charcoal-400">
+      Pricing and collaboration preferences are on the way — you&apos;ll see
+      them here soon.
+    </p>
+  </Section>
 );
 
 const Stat = ({
@@ -657,6 +725,8 @@ const CreatorDrawer = ({
                   })}
                 </div>
               </Section>
+
+              <ComingSoonSection />
             </>
           )}
         </div>
