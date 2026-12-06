@@ -8,6 +8,7 @@ import Topbar from "@/components/dashboard/Topbar";
 import AddToListModal from "@/components/lists/AddToListModal";
 import BuyCreditsModal from "@/components/credits/BuyCreditsModal";
 import PurchaseCelebration from "@/components/credits/PurchaseCelebration";
+import CreditNudge from "@/components/credits/CreditNudge";
 
 const COLLAPSED_KEY = "kudozz.sidebarCollapsed";
 
@@ -62,7 +63,10 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
           />
           <div className="transition-[padding] duration-300 ease-out lg:pl-[var(--sidebar-w)]">
             <Topbar onMenu={() => setMenuOpen(true)} />
-            <main className="px-4 pb-16 pt-6 sm:px-8">{children}</main>
+            <main className="px-4 pb-16 pt-6 sm:px-8">
+              <CreditNudge />
+              {children}
+            </main>
           </div>
           <AddToListModal />
           <BuyCreditsModal />
