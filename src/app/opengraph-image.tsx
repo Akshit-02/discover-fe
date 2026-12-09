@@ -36,9 +36,9 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
           <span style={{ fontSize: 76, fontWeight: 700, lineHeight: 1.04, letterSpacing: -2 }}>
-            India&apos;s No. 1 Influencer Discovery Tool
+            Find the right creators. Build better campaigns.
           </span>
-          <span style={{ fontSize: 30, color: "#55565C" }}>Search Instagram creators for your brand.</span>
+          <span style={{ fontSize: 30, color: "#55565C" }}>The influencer discovery tool for brands &amp; agencies in India.</span>
         </div>
         <div style={{ display: "flex", gap: 12 }}>
           {chips.map((c) => (

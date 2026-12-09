@@ -3,13 +3,12 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, EnvelopeSimple, LockSimple, Sparkle, UserCircle } from "@phosphor-icons/react";
+import { EnvelopeSimple, LockSimple, ShieldCheck, UserCircle } from "@phosphor-icons/react";
 import { autoSignIn, confirmSignUp, resendSignUpCode, signIn, signUp } from "aws-amplify/auth";
-import Button from "@/components/ui/Button";
-import Input from "@/components/ui/Input";
 import { DEFAULT_AUTHED_ROUTE } from "@/config/routes";
 import { authErrorMessage } from "@/lib/utils/authErrors";
 import AuthLayout from "./AuthLayout";
+import { AuthButton, AuthField, linkClass } from "./fields";
 import FormAlert from "./FormAlert";
 import PasswordStrength, { isStrongPassword } from "./PasswordStrength";
 import VerifyCodeStep from "./VerifyCodeStep";
@@ -39,6 +38,7 @@ const SignupForm = () => {
 
   const handleSignup = async (e: FormEvent) => {
     e.preventDefault();
+    if (loading) return;
     setFormError(null);
     if (!validate()) return;
     setLoading(true);
@@ -61,6 +61,7 @@ const SignupForm = () => {
   };
 
   const handleConfirm = async (code: string) => {
+    if (loading) return;
     setFormError(null);
     setLoading(true);
     try {
@@ -81,9 +82,12 @@ const SignupForm = () => {
   if (step === "verify") {
     return (
       <AuthLayout
+        stepKey="verify"
+        progress={{ current: 2, total: 2 }}
+        eyebrow="Step 2 of 2 · Verify email"
         title={
           <>
-            Check your <span className="italic text-coral">inbox</span>
+            Check your <em className="italic text-coral">inbox</em>
           </>
         }
         subtitle="We've sent a 6-digit code to confirm it's really you. It expires in 24 hours."
@@ -91,6 +95,7 @@ const SignupForm = () => {
         <VerifyCodeStep
           email={username}
           submitLabel="Verify & continue"
+          loadingLabel="Setting up your account…"
           loading={loading}
           error={formError}
           onSubmit={handleConfirm}
@@ -104,78 +109,98 @@ const SignupForm = () => {
     );
   }
 
+  const clear = (field: keyof typeof errors) => errors[field] && setErrors((e) => ({ ...e, [field]: undefined }));
+
   return (
     <AuthLayout
-      badge={
-        <span className="mb-5 inline-flex items-center gap-1.5 self-start rounded-full bg-coral-50 px-3 py-1.5 text-xs font-semibold text-coral-700">
-          <Sparkle size={13} weight="fill" />
-          Start discovering in under a minute
-        </span>
-      }
+      stepKey="details"
+      progress={{ current: 1, total: 2 }}
+      eyebrow="Step 1 of 2 · Your details"
       title={
         <>
-          Create your <span className="italic text-coral">account</span>
+          Start discovering <em className="italic text-coral">creators</em>
         </>
       }
-      subtitle="Get access to Kudozz Influencer Discovery and build shortlists of creators that match your brand and audience."
+      subtitle="Create your account and find relevant influencers for your next campaign."
       footer={
         <>
           Already have an account?{" "}
-          <Link href="/login" className="font-semibold text-coral-600 hover:text-coral-700">
+          <Link href="/login" className={linkClass}>
             Sign in
           </Link>
         </>
       }
     >
-      <form onSubmit={handleSignup} className="space-y-5" noValidate>
-        <FormAlert message={formError} />
-        <Input
+      <form onSubmit={handleSignup} noValidate aria-busy={loading}>
+        {formError && (
+          <div className="mb-5">
+            <FormAlert message={formError} />
+          </div>
+        )}
+        <AuthField
           label="Full name"
           name="name"
           autoComplete="name"
-          placeholder="Jane Cooper"
+          autoCapitalize="words"
+          placeholder="Your full name"
           icon={<UserCircle size={19} weight="duotone" />}
           value={name}
-          onChange={(e) => setName(e.target.value)}
+          onChange={(e) => {
+            setName(e.target.value);
+            clear("name");
+          }}
           error={errors.name}
           autoFocus
         />
-        <Input
+        <AuthField
           label="Work email"
           name="email"
           type="email"
+          inputMode="email"
           autoComplete="email"
+          autoCapitalize="none"
+          spellCheck={false}
           placeholder="you@company.com"
           icon={<EnvelopeSimple size={19} weight="duotone" />}
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            clear("email");
+          }}
           error={errors.email}
         />
-        <div>
-          <Input
-            label="Password"
-            name="password"
-            type="password"
-            autoComplete="new-password"
-            placeholder="Create a strong password"
-            icon={<LockSimple size={19} weight="duotone" />}
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            error={errors.password}
-          />
-          {password && <PasswordStrength password={password} />}
-        </div>
-        <Button
-          type="submit"
-          size="lg"
-          fullWidth
-          loading={loading}
-          rightIcon={<ArrowRight size={18} weight="bold" />}
-        >
+        <AuthField
+          label="Password"
+          name="password"
+          type="password"
+          autoComplete="new-password"
+          placeholder="Create a strong password"
+          icon={<LockSimple size={19} weight="duotone" />}
+          value={password}
+          onChange={(e) => {
+            setPassword(e.target.value);
+            clear("password");
+          }}
+          error={errors.password}
+          aria-describedby="signup-password-rules"
+          below={<PasswordStrength id="signup-password-rules" password={password} />}
+        />
+        <AuthButton type="submit" className="mt-3" loading={loading} loadingLabel="Creating your account…">
           Create account
-        </Button>
-        <p className="text-center text-xs leading-relaxed text-charcoal-300">
-          By continuing you agree to our Terms of Service and Privacy Policy.
+        </AuthButton>
+        <p className="mt-5 flex items-start justify-center gap-1.5 text-center text-[12.5px] leading-relaxed text-charcoal-400">
+          <ShieldCheck size={15} weight="duotone" aria-hidden className="mt-px shrink-0 text-charcoal-300" />
+          <span>
+            Your account information is handled securely. By continuing you agree to our{" "}
+            <a href="https://www.kudozz.in/terms" className="underline underline-offset-2 hover:text-charcoal">
+              Terms
+            </a>{" "}
+            and{" "}
+            <a href="https://www.kudozz.in/privacy-policy" className="underline underline-offset-2 hover:text-charcoal">
+              Privacy Policy
+            </a>
+            .
+          </span>
         </p>
       </form>
     </AuthLayout>

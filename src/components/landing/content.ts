@@ -16,7 +16,7 @@ export const META = {
   title: "Influencer Discovery Tool in India | Kudozz",
   description:
     "Find Instagram influencers in India by niche, followers, city, language and engagement. Evaluate creator metrics, build shortlists and unlock contacts with credits. Start free.",
-  ogTitle: "India's No. 1 Influencer Discovery Tool | Kudozz",
+  ogTitle: "Influencer Discovery Tool for Brands & Agencies in India | Kudozz",
   ogDescription:
     "Search Instagram creators by niche, followers, location, language and engagement. Shortlist the right fit and unlock contact details only when you need them.",
 };
@@ -67,6 +67,10 @@ export const FAQS: { q: string; a: string }[] = [
     a: `Credits pay for the actions that unlock data: ${CREDIT_COSTS.advancedFilter} credits for an advanced filter search (the same filter set is free to re-run for ${FILTER_UNLOCK_HOURS} hours), ${CREDIT_COSTS.openProfile} to open a creator profile, ${CREDIT_COSTS.revealEmail} for an email and ${CREDIT_COSTS.revealPhone} for a phone number. New accounts get ${SIGNUP_CREDITS} free credits valid for ${SIGNUP_CREDIT_DAYS} days. Purchased credits never expire.`,
   },
   {
+    q: "Is there a free plan?",
+    a: `There's no subscription plan, free or paid. Every new account gets ${SIGNUP_CREDITS} free credits valid for ${SIGNUP_CREDIT_DAYS} days, and basic search by name, @username and follower range never uses credits. When you need more, buy a one-time credit pack; purchased credits never expire.`,
+  },
+  {
     q: "Can I save influencers into different lists?",
     a: `Yes. In My lists you can create up to ${MAX_LISTS_PER_USER} lists, each with a name and description and up to ${MAX_CREATORS_PER_LIST} creators. Save a creator to a list straight from search results or their profile, organise lists by campaign, client or niche, and come back to them any time.`,
   },
@@ -83,3 +87,18 @@ export const FAQS: { q: string; a: string }[] = [
     a: "Match the creator to the campaign objective first. Check that their niche and content style fit your product, that their audience location and language match your customers, and that engagement and average views are healthy for their size. Review recent posts directly, look at posting consistency and confirm they disclose paid partnerships as ASCI guidelines require.",
   },
 ];
+
+/** The advanced filters in the app's Advanced filters drawer (components/discover/filters/AdvancedFiltersDrawer.tsx). */
+export const ADVANCED_FILTER_LABELS = [
+  "Niche",
+  "State",
+  "City",
+  "Language",
+  "Gender",
+  "Minimum engagement rate",
+  "Minimum average views",
+  "Minimum average likes",
+  "Posting frequency per month",
+  "Has an email on file",
+  "Has a phone number on file",
+] as const;

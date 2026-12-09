@@ -60,24 +60,88 @@
   }
 }
 
-/* Landing-page motion: content is always visible; animation is a progressive enhancement. */
+/*
+ * Landing-page motion.
+ * Content is visible by default. An inline script adds .reveal-ready to <html> before the landing markup
+ * paints; only then are [data-reveal] elements held back until LandingEffects marks them data-shown.
+ * If the effects script never runs (.reveal-live never appears), everything is released after 2.5s.
+ */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
-  @supports (animation-timeline: view()) {
-    .reveal {
-      animation: reveal-up linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 35%;
-    }
+
+  [data-reveal] {
+    transition:
+      opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--d, 0ms);
+  }
+  .reveal-ready [data-reveal]:not([data-reveal="none"]):not([data-shown]) {
+    opacity: 0.001;
+    transform: translate3d(0, 22px, 0);
+  }
+
+  /* Descendant effects keyed off an ancestor's reveal. */
+  .rv-line-x,
+  .rv-line-y,
+  .rv-pop,
+  .rv-fill {
+    transition:
+      transform 1s cubic-bezier(0.65, 0, 0.35, 1),
+      opacity 0.7s ease;
+    transition-delay: var(--d, 0ms);
+  }
+  .rv-line-x,
+  .rv-fill {
+    transform-origin: left center;
+  }
+  .rv-line-y {
+    transform-origin: center top;
+  }
+  .rv-draw {
+    transition: stroke-dashoffset 1.6s cubic-bezier(0.65, 0, 0.35, 1);
+    transition-delay: var(--d, 0ms);
+  }
+  .reveal-ready [data-reveal]:not([data-shown]) .rv-line-x,
+  .reveal-ready [data-reveal]:not([data-shown]) .rv-fill {
+    transform: scaleX(0);
+  }
+  .reveal-ready [data-reveal]:not([data-shown]) .rv-line-y {
+    transform: scaleY(0);
+  }
+  .reveal-ready [data-reveal]:not([data-shown]) .rv-pop {
+    opacity: 0.001;
+    transform: translate3d(0, 10px, 0) scale(0.96);
+  }
+  .reveal-ready [data-reveal]:not([data-shown]) .rv-draw {
+    stroke-dashoffset: var(--len, 400);
+  }
+
+  .reveal-ready:not(.reveal-live) [data-reveal],
+  .reveal-ready:not(.reveal-live) [data-reveal] * {
+    animation: reveal-release 0.01s 2.5s forwards;
+  }
+
+  /* Hero entrance (above the fold: short, CSS-only, no JS dependency). */
+  .hero-in {
+    animation: hero-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--d, 0ms);
   }
 }
 
-@keyframes reveal-up {
+@keyframes reveal-release {
+  to {
+    opacity: 1;
+    transform: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hero-in {
   from {
     opacity: 0.001;
-    transform: translateY(18px);
+    transform: translate3d(0, 18px, 0);
   }
   to {
     opacity: 1;
@@ -85,13 +149,70 @@
   }
 }
 
+@keyframes card-in {
+  from {
+    opacity: 0.001;
+    transform: translate3d(0, 12px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer utilities {
+  .card-in {
+    animation: card-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  /* Hairline dot grid used behind product frames. */
+  .dot-grid {
+    background-image: radial-gradient(rgba(32, 33, 36, 0.09) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .dot-grid-light {
+    background-image: radial-gradient(rgba(255, 247, 241, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
+/* Auth screens: each panel/step eases in when it mounts (route or step change). */
+@keyframes auth-in {
+  from {
+    opacity: 0.001;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer utilities {
+  .auth-in {
+    animation: auth-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--d, 0ms);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .auth *,
+  .auth *::before,
+  .auth *::after,
   .landing *,
   .landing *::before,
   .landing *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
     scroll-behavior: auto !important;
   }
 }

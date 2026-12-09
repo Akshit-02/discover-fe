@@ -9,9 +9,12 @@ interface OtpInputProps {
   length?: number;
   error?: boolean;
   autoFocus?: boolean;
+  /** id of the visible label for the group */
+  labelledBy?: string;
+  describedBy?: string;
 }
 
-const OtpInput = ({ value, onChange, length = 6, error, autoFocus }: OtpInputProps) => {
+const OtpInput = ({ value, onChange, length = 6, error, autoFocus, labelledBy, describedBy }: OtpInputProps) => {
   const refs = useRef<(HTMLInputElement | null)[]>([]);
   const digits = Array.from({ length }, (_, i) => value[i] || "");
 
@@ -45,7 +48,7 @@ const OtpInput = ({ value, onChange, length = 6, error, autoFocus }: OtpInputPro
   };
 
   return (
-    <div className="flex justify-between gap-2 sm:gap-3">
+    <div role="group" aria-labelledby={labelledBy} aria-describedby={describedBy} className="flex justify-between gap-2 sm:gap-2.5">
       {digits.map((digit, i) => (
         <input
           key={i}
@@ -60,14 +63,15 @@ const OtpInput = ({ value, onChange, length = 6, error, autoFocus }: OtpInputPro
           onChange={(e) => handleChange(i, e.target.value)}
           onKeyDown={(e) => handleKeyDown(i, e)}
           onPaste={handlePaste}
-          aria-label={`Digit ${i + 1}`}
+          aria-label={`Digit ${i + 1} of ${length}`}
+          aria-invalid={error || undefined}
           className={cn(
-            "h-14 w-full min-w-0 rounded-xl border bg-white text-center text-xl font-bold text-charcoal transition-all focus:outline-none focus:ring-4",
+            "h-[60px] w-full min-w-0 rounded-2xl border bg-white text-center font-display text-[26px] text-charcoal caret-coral shadow-[0_1px_2px_rgba(22,18,15,0.04)] transition-[border-color,box-shadow,background-color,transform] duration-200 focus:outline-none",
             error
-              ? "border-red-400 focus:ring-red-100"
+              ? "border-red-400 shadow-[0_0_0_4px_rgba(248,113,113,0.14)]"
               : digit
-                ? "border-coral/60 bg-coral-50/40 focus:border-coral focus:ring-coral/15"
-                : "border-sand-200 focus:border-coral focus:ring-coral/15",
+                ? "border-coral/50 bg-coral-50/50 focus:border-coral focus:shadow-[0_0_0_4px_rgba(243,107,74,0.14)]"
+                : "border-sand-200 hover:border-sand-300 focus:-translate-y-px focus:border-coral focus:shadow-[0_0_0_4px_rgba(243,107,74,0.14)]",
           )}
         />
       ))}

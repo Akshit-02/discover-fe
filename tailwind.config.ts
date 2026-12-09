@@ -48,6 +48,15 @@ const config: Config = {
           100: "#FFF7F1",
           200: "#FBEDE2",
         },
+        // Warm near-black from the Kudozz favicon tile; used for the landing page's dark surfaces.
+        ink: {
+          DEFAULT: "#16120F",
+          950: "#100D0B",
+          900: "#16120F",
+          800: "#1F1A16",
+          700: "#2B2520",
+          600: "#3A332D",
+        },
         sand: {
           DEFAULT: "#E8E4DE",
           50: "#F6F4F1",
@@ -65,6 +74,9 @@ const config: Config = {
         soft: "0 1px 2px rgba(32,33,36,0.04), 0 4px 16px -4px rgba(32,33,36,0.06)",
         lift: "0 2px 4px rgba(32,33,36,0.04), 0 16px 40px -12px rgba(32,33,36,0.16)",
         glow: "0 10px 30px -10px rgba(243,107,74,0.55)",
+        frame:
+          "0 0 0 1px rgba(32,33,36,0.06), 0 2px 4px rgba(32,33,36,0.04), 0 24px 48px -16px rgba(32,33,36,0.18), 0 60px 120px -40px rgba(243,107,74,0.22)",
+        float: "0 0 0 1px rgba(32,33,36,0.05), 0 12px 32px -8px rgba(32,33,36,0.22)",
       },
       backgroundImage: {
         "brand-gradient": "linear-gradient(135deg, #F36B4A 0%, #FFAD66 100%)",

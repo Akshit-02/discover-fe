@@ -35,7 +35,8 @@ export const viewport: Viewport = {
 // — app/(auth)/layout.tsx and app/dashboard/layout.tsx — so public pages server-render their full HTML.
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className={`${jakarta.variable} ${fraunces.variable}`}>
+    // suppressHydrationWarning: the landing page adds a motion class to <html> before hydration.
+    <html lang="en-IN" className={`${jakarta.variable} ${fraunces.variable}`} suppressHydrationWarning>
       <body>
         <noscript>
           <iframe

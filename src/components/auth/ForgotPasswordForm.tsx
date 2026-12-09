@@ -3,17 +3,23 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ArrowRight, EnvelopeSimple, LockSimple } from "@phosphor-icons/react";
+import { ArrowLeft, EnvelopeSimple, LockSimple } from "@phosphor-icons/react";
 import { confirmResetPassword, resetPassword } from "aws-amplify/auth";
-import Button from "@/components/ui/Button";
-import Input from "@/components/ui/Input";
 import { authErrorMessage } from "@/lib/utils/authErrors";
 import AuthLayout from "./AuthLayout";
+import { AuthButton, AuthField } from "./fields";
 import FormAlert from "./FormAlert";
 import PasswordStrength, { isStrongPassword } from "./PasswordStrength";
 import VerifyCodeStep from "./VerifyCodeStep";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+// Reset has no password to be "incorrect", so word these for this screen.
+const RESET_ERRORS = {
+  UserNotFoundException: "We couldn't send a reset code to that email. Check the address and try again.",
+  NotAuthorizedException: "We couldn't reset the password for this account. Please contact support.",
+  InvalidParameterException: "We couldn't send a reset code to that email. Check the address and try again.",
+};
 
 const ForgotPasswordForm = () => {
   const router = useRouter();
@@ -32,6 +38,7 @@ const ForgotPasswordForm = () => {
 
   const handleRequest = async (e: FormEvent) => {
     e.preventDefault();
+    if (loading) return;
     setFormError(null);
     if (!EMAIL_REGEX.test(username)) {
       setEmailError("Enter a valid email address");
@@ -43,13 +50,14 @@ const ForgotPasswordForm = () => {
       await sendCode();
       setStep("reset");
     } catch (error) {
-      setFormError(authErrorMessage(error));
+      setFormError(authErrorMessage(error, RESET_ERRORS));
     } finally {
       setLoading(false);
     }
   };
 
   const handleReset = async (code: string) => {
+    if (loading) return;
     setFormError(null);
     if (!isStrongPassword(newPassword)) {
       setFormError("Choose a password that meets all requirements.");
@@ -60,7 +68,7 @@ const ForgotPasswordForm = () => {
       await confirmResetPassword({ username, confirmationCode: code, newPassword });
       router.replace("/login?reset=1");
     } catch (error) {
-      setFormError(authErrorMessage(error));
+      setFormError(authErrorMessage(error, RESET_ERRORS));
       setLoading(false);
     }
   };
@@ -68,16 +76,20 @@ const ForgotPasswordForm = () => {
   if (step === "reset") {
     return (
       <AuthLayout
+        stepKey="reset"
+        progress={{ current: 2, total: 2 }}
+        eyebrow="Step 2 of 2 · New password"
         title={
           <>
-            Set a new <span className="italic text-coral">password</span>
+            Check your <em className="italic text-coral">inbox</em>
           </>
         }
-        subtitle="Enter the code from your email and choose a new password."
+        subtitle="If an account exists for this email, we've sent a 6-digit reset code. Enter it below and choose a new password."
       >
         <VerifyCodeStep
           email={username}
           submitLabel="Update password"
+          loadingLabel="Updating password…"
           loading={loading}
           error={formError}
           onSubmit={handleReset}
@@ -88,19 +100,18 @@ const ForgotPasswordForm = () => {
           }}
           canSubmit={isStrongPassword(newPassword)}
         >
-          <div>
-            <Input
-              label="New password"
-              name="newPassword"
-              type="password"
-              autoComplete="new-password"
-              placeholder="Create a strong password"
-              icon={<LockSimple size={19} weight="duotone" />}
-              value={newPassword}
-              onChange={(e) => setNewPassword(e.target.value)}
-            />
-            {newPassword && <PasswordStrength password={newPassword} />}
-          </div>
+          <AuthField
+            label="New password"
+            name="newPassword"
+            type="password"
+            autoComplete="new-password"
+            placeholder="Create a strong password"
+            icon={<LockSimple size={19} weight="duotone" />}
+            value={newPassword}
+            onChange={(e) => setNewPassword(e.target.value)}
+            aria-describedby="reset-password-rules"
+            below={<PasswordStrength id="reset-password-rules" password={newPassword} />}
+          />
         </VerifyCodeStep>
       </AuthLayout>
     );
@@ -108,44 +119,51 @@ const ForgotPasswordForm = () => {
 
   return (
     <AuthLayout
+      stepKey="request"
+      progress={{ current: 1, total: 2 }}
+      eyebrow="Step 1 of 2 · Find your account"
       title={
         <>
-          Forgot your <span className="italic text-coral">password?</span>
+          Forgot your <em className="italic text-coral">password?</em>
         </>
       }
-      subtitle="No worries. Enter the email you signed up with and we'll send you a reset code."
+      subtitle="No worries. Enter your registered email address and we'll send you a code to reset it."
       footer={
         <Link
           href="/login"
-          className="inline-flex items-center gap-1.5 font-semibold text-charcoal-500 hover:text-charcoal"
+          className="inline-flex items-center gap-1.5 rounded font-semibold text-charcoal-500 transition-colors hover:text-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coral/50"
         >
-          <ArrowLeft size={15} weight="bold" /> Back to sign in
+          <ArrowLeft size={15} weight="bold" aria-hidden /> Back to sign in
         </Link>
       }
     >
-      <form onSubmit={handleRequest} className="space-y-5" noValidate>
-        <FormAlert message={formError} />
-        <Input
-          label="Email"
+      <form onSubmit={handleRequest} noValidate aria-busy={loading}>
+        {formError && (
+          <div className="mb-5">
+            <FormAlert message={formError} />
+          </div>
+        )}
+        <AuthField
+          label="Email address"
           name="email"
           type="email"
+          inputMode="email"
           autoComplete="email"
+          autoCapitalize="none"
+          spellCheck={false}
           placeholder="you@company.com"
           icon={<EnvelopeSimple size={19} weight="duotone" />}
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            if (emailError) setEmailError(null);
+          }}
           error={emailError}
           autoFocus
         />
-        <Button
-          type="submit"
-          size="lg"
-          fullWidth
-          loading={loading}
-          rightIcon={<ArrowRight size={18} weight="bold" />}
-        >
+        <AuthButton type="submit" className="mt-3" loading={loading} loadingLabel="Sending code…">
           Send reset code
-        </Button>
+        </AuthButton>
       </form>
     </AuthLayout>
   );

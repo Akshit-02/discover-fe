@@ -3,13 +3,12 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ArrowRight, EnvelopeSimple, LockSimple } from "@phosphor-icons/react";
+import { EnvelopeSimple, LockSimple } from "@phosphor-icons/react";
 import { confirmSignUp, resendSignUpCode, signIn } from "aws-amplify/auth";
-import Button from "@/components/ui/Button";
-import Input from "@/components/ui/Input";
 import { safeRedirect } from "@/config/routes";
 import { authErrorMessage } from "@/lib/utils/authErrors";
 import AuthLayout from "./AuthLayout";
+import { AuthButton, AuthField, linkClass } from "./fields";
 import FormAlert from "./FormAlert";
 import VerifyCodeStep from "./VerifyCodeStep";
 
@@ -27,6 +26,8 @@ const LoginForm = () => {
   const [formError, setFormError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [needsConfirmation, setNeedsConfirmation] = useState(false);
+  // Set once Cognito confirms the sign-in, so the button stays in its "opening" state during navigation.
+  const [redirecting, setRedirecting] = useState(false);
 
   const validate = () => {
     const next: typeof errors = {};
@@ -39,6 +40,7 @@ const LoginForm = () => {
   const doSignIn = async () => {
     const { nextStep } = await signIn({ username: email.trim().toLowerCase(), password });
     if (nextStep.signInStep === "DONE") {
+      setRedirecting(true);
       router.replace(redirectTo);
       return;
     }
@@ -52,6 +54,7 @@ const LoginForm = () => {
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
+    if (loading || redirecting) return;
     setFormError(null);
     if (!validate()) return;
     setLoading(true);
@@ -69,6 +72,7 @@ const LoginForm = () => {
   };
 
   const handleConfirm = async (code: string) => {
+    if (loading || redirecting) return;
     setFormError(null);
     setLoading(true);
     try {
@@ -84,16 +88,24 @@ const LoginForm = () => {
   if (needsConfirmation) {
     return (
       <AuthLayout
-        title="Verify your email"
+        stepKey="verify"
+        eyebrow="Verify your email"
+        title={
+          <>
+            Check your <em className="italic text-coral">inbox</em>
+          </>
+        }
         subtitle="Your account isn't verified yet. Enter the code we just emailed you to finish signing in."
       >
         <VerifyCodeStep
-          email={email}
+          email={email.trim().toLowerCase()}
           submitLabel="Verify & sign in"
-          loading={loading}
+          loadingLabel={redirecting ? "Opening your dashboard…" : "Verifying…"}
+          loading={loading || redirecting}
           error={formError}
           onSubmit={handleConfirm}
           onResend={() => resendSignUpCode({ username: email.trim().toLowerCase() }).then(() => undefined)}
+          backLabel="Back to sign in"
           onBack={() => {
             setNeedsConfirmation(false);
             setFormError(null);
@@ -103,68 +115,80 @@ const LoginForm = () => {
     );
   }
 
+  const clear = (field: keyof typeof errors) => errors[field] && setErrors((e) => ({ ...e, [field]: undefined }));
+
   return (
     <AuthLayout
+      stepKey="signin"
       title={
         <>
-          Welcome <span className="italic text-coral">back</span>
+          Welcome <em className="italic text-coral">back</em>
         </>
       }
-      subtitle="Sign in to Kudozz Influencer Discovery to find creators for your next campaign."
+      subtitle="Sign in to continue discovering the right creators for your campaigns."
       footer={
         <>
-          New here?{" "}
-          <Link href="/signup" className="font-semibold text-coral-600 hover:text-coral-700">
-            Create an account
+          Don&apos;t have an account?{" "}
+          <Link href="/signup" className={linkClass}>
+            Create one
           </Link>
         </>
       }
     >
-      <form onSubmit={handleSubmit} className="space-y-5" noValidate>
-        {justReset && !formError && (
-          <FormAlert tone="success" message="Password updated. Sign in with your new password." />
-        )}
-        <FormAlert message={formError} />
-        <Input
-          label="Work email"
-          name="email"
-          type="email"
-          autoComplete="email"
-          placeholder="you@company.com"
-          icon={<EnvelopeSimple size={19} weight="duotone" />}
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          error={errors.email}
-          autoFocus
-        />
-        <Input
-          label="Password"
-          name="password"
-          type="password"
-          autoComplete="current-password"
-          placeholder="Enter your password"
-          icon={<LockSimple size={19} weight="duotone" />}
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          error={errors.password}
-          hint={
-            <Link
-              href="/forgot-password"
-              className="text-[13px] font-semibold text-coral-600 hover:text-coral-700"
-            >
-              Forgot password?
-            </Link>
-          }
-        />
-        <Button
+      <form onSubmit={handleSubmit} noValidate aria-busy={loading || redirecting}>
+        <div className="space-y-3 empty:hidden">
+          {justReset && !formError && (
+            <FormAlert tone="success" message="Password updated. Sign in with your new password." />
+          )}
+          <FormAlert message={formError} />
+        </div>
+        <div className={justReset || formError ? "mt-5" : undefined}>
+          <AuthField
+            label="Email address"
+            name="email"
+            type="email"
+            inputMode="email"
+            autoComplete="username"
+            autoCapitalize="none"
+            spellCheck={false}
+            placeholder="you@company.com"
+            icon={<EnvelopeSimple size={19} weight="duotone" />}
+            value={email}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              clear("email");
+            }}
+            error={errors.email}
+            autoFocus
+          />
+          <AuthField
+            label="Password"
+            name="password"
+            type="password"
+            autoComplete="current-password"
+            placeholder="Enter your password"
+            icon={<LockSimple size={19} weight="duotone" />}
+            value={password}
+            onChange={(e) => {
+              setPassword(e.target.value);
+              clear("password");
+            }}
+            error={errors.password}
+            aside={
+              <Link href="/forgot-password" className={`text-[13px] ${linkClass}`}>
+                Forgot password?
+              </Link>
+            }
+          />
+        </div>
+        <AuthButton
           type="submit"
-          size="lg"
-          fullWidth
-          loading={loading}
-          rightIcon={<ArrowRight size={18} weight="bold" />}
+          className="mt-3"
+          loading={loading || redirecting}
+          loadingLabel={redirecting ? "Opening your dashboard…" : "Signing in…"}
         >
           Sign in
-        </Button>
+        </AuthButton>
       </form>
     </AuthLayout>
   );

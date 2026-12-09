@@ -6,10 +6,10 @@ const FormAlert = ({ message, tone = "error" }: { message?: string | null; tone?
     <div
       role="alert"
       className={cn(
-        "flex animate-fade-up items-start gap-2.5 rounded-xl border px-3.5 py-3 text-[13.5px] font-medium",
+        "flex animate-fade-up items-start gap-2.5 rounded-2xl border px-4 py-3 text-[13.5px] font-medium leading-snug",
         tone === "error"
-          ? "border-red-200 bg-red-50 text-red-700"
-          : "border-emerald-200 bg-emerald-50 text-emerald-700",
+          ? "border-red-200/80 bg-red-50/80 text-red-700"
+          : "border-emerald-200/80 bg-emerald-50/80 text-emerald-800",
       )}
     >
       {tone === "error" ? (
