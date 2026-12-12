@@ -24,10 +24,10 @@ export type BlogBlock =
 
 export type BlogFaq = { question: string; answer: string };
 
-export type BlogCategory = "Creator Discovery" | "Campaign Planning" | "Outreach & Partnerships" | "Measurement";
+export type BlogCategory = "Creator Discovery" | "Campaign Planning" | "Outreach & Partnerships" | "Measurement" | "Agency Resources" | "Agency Growth";
 
 /** Display order of categories on the blog index. */
-export const BLOG_CATEGORIES: BlogCategory[] = ["Creator Discovery", "Campaign Planning", "Outreach & Partnerships", "Measurement"];
+export const BLOG_CATEGORIES: BlogCategory[] = ["Creator Discovery", "Campaign Planning", "Outreach & Partnerships", "Measurement", "Agency Resources", "Agency Growth"];
 
 export type BlogPost = {
   slug: string;

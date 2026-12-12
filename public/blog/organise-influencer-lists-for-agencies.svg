@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Creator lists organised in three layers: client and campaign lists such as Cafe Chain Bengaluru Launch, reusable niche and city pools such as Food creators Bengaluru, and a separate approved list, all following one naming convention with a review date</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Organise creator lists in three layers</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">One naming pattern, prospects kept apart from approved creators, a review date on every list.</text>
+<g fill="#202124">
+<rect x="80" y="190" width="460" height="400" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="190" width="460" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="224" font-size="20" font-weight="700">1 CAMPAIGN LISTS</text>
+<rect x="104" y="266" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="120" y="300" font-size="16">Client: Beauty Brand — Festive Campaign</text>
+<rect x="104" y="336" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="120" y="370" font-size="16">Client: Cafe Chain — Bengaluru Launch</text>
+<rect x="104" y="406" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="120" y="440" font-size="16">Client: Fashion Brand — Summer Collection</text>
+<rect x="104" y="476" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="120" y="510" font-size="16">Client: Fitness Brand — Regional Campaign</text>
+<text x="104" y="566" font-size="15" opacity=".65">Active research for one brief</text>
+<rect x="570" y="190" width="460" height="400" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="570" y="190" width="460" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="594" y="224" font-size="20" font-weight="700">2 REUSABLE POOLS</text>
+<rect x="594" y="266" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="610" y="300" font-size="16">Pool: Food — Bengaluru</text>
+<rect x="594" y="336" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="610" y="370" font-size="16">Pool: Beauty — Hindi</text>
+<rect x="594" y="406" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="610" y="440" font-size="16">Pool: Fitness — Marathi</text>
+<text x="594" y="566" font-size="15" opacity=".65">By niche, city or language, reviewed quarterly</text>
+<rect x="1060" y="190" width="460" height="400" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="1060" y="190" width="460" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="1084" y="224" font-size="20" font-weight="700">3 APPROVED LISTS</text>
+<rect x="1084" y="266" width="412" height="56" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1100" y="300" font-size="16">Approved: Cafe Chain — Bengaluru Launch</text>
+<text x="1084" y="370" font-size="17" opacity=".8">Only client-signed-off creators</text>
+<text x="1084" y="404" font-size="17" opacity=".8">Approval date and approver</text>
+<text x="1084" y="438" font-size="17" opacity=".8">recorded in your tracker</text>
+<text x="1084" y="566" font-size="15" opacity=".65">Never mixed with prospects</text>
+</g>
+<text x="80" y="636" font-size="17" fill="#202124" opacity=".8">Every list description: Brief · Owner · Created · Review by · Status</text>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

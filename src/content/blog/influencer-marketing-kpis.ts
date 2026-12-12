@@ -302,7 +302,8 @@ export const influencerMarketingKpis: BlogPost = {
     { type: "heading", text: "A sample influencer campaign report template", id: "reporting-template" },
     {
       type: "paragraph",
-      text: "Keep one row per creator per post, plus a total row. Write the source next to each metric and the date you captured it, because Instagram numbers keep growing for days after posting. Seven days after go-live is a common capture point; whatever you choose, use it for every creator.",
+      text: "Keep one row per creator per post, plus a total row. Write the source next to each metric and the date you captured it, because Instagram numbers keep growing for days after posting. Seven days after go-live is a common capture point; whatever you choose, use it for every creator. If you're an agency turning these numbers into a document for a client, our guide to client-facing influencer marketing reports covers the executive summary, budget utilisation and recommendations.",
+      links: [{ text: "client-facing influencer marketing reports", href: "/blog/influencer-marketing-report-for-clients" }],
     },
     {
       type: "table",

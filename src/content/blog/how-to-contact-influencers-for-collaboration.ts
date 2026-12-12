@@ -284,7 +284,8 @@ export const contactInfluencersForCollaboration: BlogPost = {
     { type: "heading", text: "How to track outreach and responses", id: "tracking" },
     {
       type: "paragraph",
-      text: "Once you're contacting more than ten creators, a shared sheet stops double messages, missed follow-ups and two teammates quoting different fees. Columns like these are enough for most teams:",
+      text: "Once you're contacting more than ten creators, a shared sheet stops double messages, missed follow-ups and two teammates quoting different fees. Columns like these are enough for most teams. Agencies contacting creators for several clients at once will need more structure; see how to build a creator outreach process for an agency team.",
+      links: [{ text: "build a creator outreach process for an agency team", href: "/blog/creator-outreach-process-for-agencies" }],
     },
     {
       type: "template",
@@ -341,8 +342,9 @@ export const contactInfluencersForCollaboration: BlogPost = {
     { type: "heading", text: "Final thoughts", id: "conclusion" },
     {
       type: "paragraph",
-      text: "Good influencer outreach is less about the perfect template than about preparation: a clear offer, a shortlist of creators who genuinely fit, and a message that shows you've looked at their work. Use the contact routes creators have chosen, keep the first message short, follow up once or twice, and track every reply. To build that shortlist, Kudozz Influencer Discovery lets you search Instagram creators in India by niche, city, language, follower range and engagement, and reveal an email or phone number where one is on file. If you'd rather hand outreach to a team, the Kudozz agency also offers outreach management for brand campaigns.",
+      text: "Good influencer outreach is less about the perfect template than about preparation: a clear offer, a shortlist of creators who genuinely fit (our guide on evaluating influencers before recommending them covers how to check that), and a message that shows you've looked at their work. Use the contact routes creators have chosen, keep the first message short, follow up once or twice, and track every reply. To build that shortlist, Kudozz Influencer Discovery lets you search Instagram creators in India by niche, city, language, follower range and engagement, and reveal an email or phone number where one is on file. If you'd rather hand outreach to a team, the Kudozz agency also offers outreach management for brand campaigns.",
       links: [
+        { text: "evaluating influencers before recommending them", href: "/blog/how-agencies-evaluate-influencers" },
         { text: "Kudozz Influencer Discovery", href: "/signup" },
         { text: "outreach management", href: "https://www.kudozz.in/services/outreach-management" },
       ],

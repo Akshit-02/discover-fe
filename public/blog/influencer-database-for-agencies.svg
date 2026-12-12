@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">An agency influencer database in three linked tables: creator records with handle, niche, city, language and metrics; client and campaign records; and an association table holding evaluation status, last checked date and exclusivity notes</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">An influencer database for agencies</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Creator facts in one table, client decisions in another, a date on every number.</text>
+<g fill="#202124">
+<rect x="80" y="190" width="440" height="430" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="190" width="440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="224" font-size="20" font-weight="700">1 CREATORS</text>
+<text x="104" y="282" font-size="17" opacity=".8">Instagram handle (unique key)</text>
+<text x="104" y="318" font-size="17" opacity=".8">Niche and secondary niches</text>
+<text x="104" y="354" font-size="17" opacity=".8">City, state, content languages</text>
+<text x="104" y="390" font-size="17" opacity=".8">Followers, engagement rate</text>
+<text x="104" y="426" font-size="17" opacity=".8">Avg views, avg likes</text>
+<text x="104" y="462" font-size="17" opacity=".8">Metrics last checked: date</text>
+<text x="104" y="498" font-size="17" opacity=".8">Email / phone available (Y/N)</text>
+<text x="104" y="534" font-size="17" opacity=".8">Past brand collaborations</text>
+<text x="104" y="570" font-size="17" opacity=".8">Internal flags</text>
+<rect x="1080" y="190" width="440" height="430" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="1080" y="190" width="440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="1104" y="224" font-size="20" font-weight="700">2 CLIENTS AND CAMPAIGNS</text>
+<text x="1104" y="282" font-size="17" opacity=".8">Campaign ID</text>
+<text x="1104" y="318" font-size="17" opacity=".8">Client (or internal code)</text>
+<text x="1104" y="354" font-size="17" opacity=".8">Campaign name</text>
+<text x="1104" y="390" font-size="17" opacity=".8">Category</text>
+<text x="1104" y="426" font-size="17" opacity=".8">Exclusivity terms</text>
+<text x="1104" y="462" font-size="17" opacity=".8">Confidential until: date</text>
+<rect x="600" y="300" width="400" height="260" fill="#FFF7F1" stroke="#202124" stroke-width="3"/>
+<text x="624" y="340" font-size="20" font-weight="700">3 ASSOCIATIONS</text>
+<text x="624" y="372" font-size="16" opacity=".7">one row per creator per campaign</text>
+<text x="624" y="410" font-size="17" opacity=".8">Status: Prospect → Approved</text>
+<text x="624" y="444" font-size="17" opacity=".8">Fit score and decision reason</text>
+<text x="624" y="478" font-size="17" opacity=".8">Researched by, date</text>
+<text x="624" y="512" font-size="17" opacity=".8">Exclusivity conflict (Y/N)</text>
+</g>
+<g stroke="#202124" stroke-width="3" fill="none">
+<line x1="520" y1="430" x2="600" y2="430"/>
+<line x1="1000" y1="430" x2="1080" y2="430"/>
+</g>
+<text x="534" y="416" font-size="14" fill="#202124" opacity=".65">creator ID</text>
+<text x="1008" y="416" font-size="14" fill="#202124" opacity=".65">campaign ID</text>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

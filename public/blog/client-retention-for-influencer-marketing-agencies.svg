@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Client retention cycle for an influencer marketing agency: onboarding with clear expectations, a fixed communication rhythm, honest campaign reporting, quarterly business reviews and a renewal or expansion decision, with warning signs to watch at every stage</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">The agency client retention cycle</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Clients stay with agencies they understand and trust, campaign after campaign.</text>
+<g fill="#202124" font-size="20">
+<rect x="80" y="196" width="250" height="190" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="100" y="234" font-weight="700">1 Onboard</text>
+<text x="100" y="268" font-size="16" opacity=".75">Goal, KPI, scope,</text>
+<text x="100" y="292" font-size="16" opacity=".75">approvers and</text>
+<text x="100" y="316" font-size="16" opacity=".75">turnaround in writing</text>
+<rect x="374" y="196" width="250" height="190" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="394" y="234" font-weight="700">2 Communicate</text>
+<text x="394" y="268" font-size="16" opacity=".75">Weekly updates,</text>
+<text x="394" y="292" font-size="16" opacity=".75">24-hour issue calls,</text>
+<text x="394" y="316" font-size="16" opacity=".75">monthly reviews</text>
+<rect x="668" y="196" width="250" height="190" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="688" y="234" font-weight="700">3 Report honestly</text>
+<text x="688" y="268" font-size="16" opacity=".75">Results vs targets,</text>
+<text x="688" y="292" font-size="16" opacity=".75">misses flagged early,</text>
+<text x="688" y="316" font-size="16" opacity=".75">limits explained</text>
+<rect x="962" y="196" width="250" height="190" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="982" y="234" font-weight="700">4 Quarterly review</text>
+<text x="982" y="268" font-size="16" opacity=".75">Programme results,</text>
+<text x="982" y="292" font-size="16" opacity=".75">client plans, next</text>
+<text x="982" y="316" font-size="16" opacity=".75">quarter and a test</text>
+<rect x="1256" y="196" width="264" height="190" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="1276" y="234" font-weight="700">5 Renew or expand</text>
+<text x="1276" y="268" font-size="16">Repeatable programme;</text>
+<text x="1276" y="292" font-size="16">extra services only</text>
+<text x="1276" y="316" font-size="16">where data supports</text>
+<path d="M330 291 H374 M624 291 H668 M918 291 H962 M1212 291 H1256" stroke="#202124" stroke-width="3"/>
+<path d="M1388 386 V430 H205 V386" fill="none" stroke="#202124" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="560" y="420" font-size="16" opacity=".75">Each campaign builds on what the last one taught</text>
+<rect x="80" y="470" width="1440" height="160" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="104" y="508" font-weight="700">Warning signs to act on</text>
+<text x="104" y="546" font-size="16" opacity=".75">Unwritten expectations · surprise costs or delays · slow client approvals blamed on the agency</text>
+<text x="104" y="574" font-size="16" opacity=".75">Late or spun bad news · account manager changes without handover · every campaign starting from zero</text>
+<text x="104" y="602" font-size="16" opacity=".75">Unpaid scope creep · persistent late payments · requests to skip disclosure labels</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

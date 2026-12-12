@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Agency creator outreach process: client approves the shortlist, outreach goes out in waves with primary creators first, one owner per creator, every reply logged against a status, opt-outs recorded in a do-not-contact register, and progress reported to the client weekly</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">The agency creator outreach process</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Discovery finds creators. Outreach commits the client's name and money, so it runs on rules.</text>
+<rect x="80" y="186" width="1440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="186" width="1440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="220" font-size="20" font-weight="700" fill="#202124">OUTREACH SYSTEM · MANY CLIENTS, NO COLLISIONS</text>
+<g fill="#202124" font-size="20">
+<rect x="104" y="262" width="320" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="124" y="298" font-weight="700">1 Client sign-off</text>
+<text x="124" y="332" font-size="16" opacity=".75">Only approved creators</text>
+<text x="124" y="356" font-size="16" opacity=".75">are contacted; client</text>
+<text x="124" y="380" font-size="16" opacity=".75">naming agreed up front</text>
+<rect x="448" y="262" width="320" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="468" y="298" font-weight="700">2 Waves</text>
+<text x="468" y="332" font-size="16" opacity=".75">Wave 1 primaries,</text>
+<text x="468" y="356" font-size="16" opacity=".75">wave 2 named backups,</text>
+<text x="468" y="380" font-size="16" opacity=".75">wave 3 fresh research</text>
+<rect x="792" y="262" width="320" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="812" y="298" font-weight="700">3 One owner</text>
+<text x="812" y="332" font-size="16" opacity=".75">One executive per</text>
+<text x="812" y="356" font-size="16" opacity=".75">creator, checked before</text>
+<text x="812" y="380" font-size="16" opacity=".75">every first message</text>
+<rect x="1136" y="262" width="360" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1156" y="298" font-weight="700">4 Budget policy</text>
+<text x="1156" y="332" font-size="16" opacity=".75">Quote, band or fixed offer;</text>
+<text x="1156" y="356" font-size="16" opacity=".75">never share another client's</text>
+<text x="1156" y="380" font-size="16" opacity=".75">budget or creator's fee</text>
+<rect x="104" y="452" width="430" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="124" y="488" font-weight="700">5 Status with exit rules</text>
+<text x="124" y="522" font-size="16" opacity=".75">Contacted, in conversation, quote,</text>
+<text x="124" y="546" font-size="16" opacity=".75">negotiating, agreed, declined,</text>
+<text x="124" y="570" font-size="16" opacity=".75">no response, do not contact</text>
+<rect x="558" y="452" width="430" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="578" y="488" font-weight="700">6 Records and opt-outs</text>
+<text x="578" y="522" font-size="16" opacity=".75">One contact record per creator,</text>
+<text x="578" y="546" font-size="16" opacity=".75">do-not-contact register,</text>
+<text x="578" y="570" font-size="16" opacity=".75">limited access to personal data</text>
+<rect x="1012" y="452" width="484" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="1032" y="488" font-weight="700">7 Weekly client update</text>
+<text x="1032" y="522" font-size="16" opacity=".75">Agreed, quotes awaiting approval,</text>
+<text x="1032" y="546" font-size="16" opacity=".75">no response, backups activated,</text>
+<text x="1032" y="570" font-size="16" opacity=".75">decisions needed and by when</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

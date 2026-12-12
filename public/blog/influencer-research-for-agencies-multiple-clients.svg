@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Managing influencer research across five client accounts: every request enters one intake queue, gets a priority and a per-client research brief, is researched against shared criteria in a separate client workspace, and goes through internal review before the client sees it</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Influencer research across multiple clients</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">One intake queue, separate client workspaces, the same core criteria for every creator.</text>
+<rect x="80" y="190" width="300" height="440" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="234" font-size="22" font-weight="700" fill="#202124">1 Intake queue</text>
+<text x="104" y="280" font-size="17" fill="#202124">Client, campaign</text>
+<text x="104" y="314" font-size="17" fill="#202124">Requester, due date</text>
+<text x="104" y="348" font-size="17" fill="#202124">Creators needed</text>
+<text x="104" y="382" font-size="17" fill="#202124">Priority 1, 2 or 3</text>
+<text x="104" y="416" font-size="17" fill="#202124">Research brief link</text>
+<text x="104" y="590" font-size="15" fill="#202124" opacity=".8">Confirmed campaigns first</text>
+<text x="440" y="214" font-size="18" font-weight="700" fill="#202124">2 Separate client workspaces, shared core criteria</text>
+<rect x="440" y="232" width="700" height="64" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="462" y="272" font-size="18" font-weight="700" fill="#202124">Client: Skincare D2C</text>
+<text x="720" y="272" font-size="17" fill="#202124" opacity=".75">Sunscreen Launch</text>
+<rect x="1060" y="248" width="60" height="32" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1074" y="270" font-size="16" font-weight="700" fill="#202124">P1</text>
+<line x1="380" y1="264" x2="440" y2="264" stroke="#202124" stroke-width="2"/>
+<line x1="1140" y1="264" x2="1200" y2="264" stroke="#202124" stroke-width="2"/>
+<rect x="440" y="312" width="700" height="64" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="462" y="352" font-size="18" font-weight="700" fill="#202124">Client: Cafe Chain</text>
+<text x="720" y="352" font-size="17" fill="#202124" opacity=".75">Bengaluru Launch</text>
+<rect x="1060" y="328" width="60" height="32" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1074" y="350" font-size="16" font-weight="700" fill="#202124">P1</text>
+<line x1="380" y1="344" x2="440" y2="344" stroke="#202124" stroke-width="2"/>
+<line x1="1140" y1="344" x2="1200" y2="344" stroke="#202124" stroke-width="2"/>
+<rect x="440" y="392" width="700" height="64" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="462" y="432" font-size="18" font-weight="700" fill="#202124">Client: Fashion Label</text>
+<text x="720" y="432" font-size="17" fill="#202124" opacity=".75">Festive Pitch</text>
+<rect x="1060" y="408" width="60" height="32" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1074" y="430" font-size="16" font-weight="700" fill="#202124">P2</text>
+<line x1="380" y1="424" x2="440" y2="424" stroke="#202124" stroke-width="2"/>
+<line x1="1140" y1="424" x2="1200" y2="424" stroke="#202124" stroke-width="2"/>
+<rect x="440" y="472" width="700" height="64" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="462" y="512" font-size="18" font-weight="700" fill="#202124">Client: Fitness App</text>
+<text x="720" y="512" font-size="17" fill="#202124" opacity=".75">Tamil Nadu</text>
+<rect x="1060" y="488" width="60" height="32" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1074" y="510" font-size="16" font-weight="700" fill="#202124">P2</text>
+<line x1="380" y1="504" x2="440" y2="504" stroke="#202124" stroke-width="2"/>
+<line x1="1140" y1="504" x2="1200" y2="504" stroke="#202124" stroke-width="2"/>
+<rect x="440" y="552" width="700" height="64" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="462" y="592" font-size="18" font-weight="700" fill="#202124">Client: Home Decor</text>
+<text x="720" y="592" font-size="17" fill="#202124" opacity=".75">Always-On</text>
+<rect x="1060" y="568" width="60" height="32" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1074" y="590" font-size="16" font-weight="700" fill="#202124">P3</text>
+<line x1="380" y1="584" x2="440" y2="584" stroke="#202124" stroke-width="2"/>
+<line x1="1140" y1="584" x2="1200" y2="584" stroke="#202124" stroke-width="2"/>
+<rect x="1200" y="190" width="320" height="440" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="1224" y="234" font-size="22" font-weight="700" fill="#202124">3 Review and track</text>
+<text x="1224" y="280" font-size="17" fill="#202124">Internal review</text>
+<text x="1224" y="320" font-size="17" fill="#202124">Client approval</text>
+<text x="1224" y="360" font-size="17" fill="#202124">Feedback recorded</text>
+<text x="1224" y="400" font-size="17" fill="#202124">Shortlists delivered</text>
+<text x="1224" y="440" font-size="17" fill="#202124">Approval rate</text>
+<text x="1224" y="480" font-size="17" fill="#202124">Revision rounds</text>
+<text x="1224" y="520" font-size="17" fill="#202124">No cross-client sharing</text>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

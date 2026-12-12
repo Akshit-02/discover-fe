@@ -118,7 +118,8 @@ export const instagramInfluencersTargetAudience: BlogPost = {
       },
       {
         type: "paragraph",
-        text: "Clues inside the content help too. Local landmarks, city-specific events, comments mentioning neighbourhoods and replies in the local language suggest a local audience. Content about national topics with no local references suggests a scattered one.",
+        text: "Clues inside the content help too. Local landmarks, city-specific events, comments mentioning neighbourhoods and replies in the local language suggest a local audience. Content about national topics with no local references suggests a scattered one. For campaigns spread across several states and languages, see how to build regional influencer shortlists across India.",
+        links: [{ text: "build regional influencer shortlists across India", href: "/blog/regional-influencer-shortlists-india" }],
       },
       { type: "subheading", text: "Language often matters more than city" },
       {

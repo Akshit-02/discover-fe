@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Six-stage agency pitch path for one target brand: research the brand, find the decision-maker, send a specific first message, show a creator direction, handle objections, and book a discovery meeting</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Pitching one brand, step by step</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Earn a discovery meeting by showing you understand the brand, not by sending a deck.</text>
+<rect x="80" y="186" width="1440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="186" width="1440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="220" font-size="20" font-weight="700" fill="#202124">HYPOTHETICAL BENGALURU SKINCARE BRAND · FROM RESEARCH TO DISCOVERY CALL</text>
+<g fill="#202124" font-size="20">
+<rect x="104" y="262" width="448" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="124" y="298" font-weight="700">1 Research the brand</text>
+<text x="124" y="332" font-size="16" opacity=".75">Products, customers, Instagram,</text>
+<text x="124" y="356" font-size="16" opacity=".75">existing creator posts, launches</text>
+<rect x="576" y="262" width="448" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="596" y="298" font-weight="700">2 Find the decision-maker</text>
+<text x="596" y="332" font-size="16" opacity=".75">Founder, head of growth or</text>
+<text x="596" y="356" font-size="16" opacity=".75">digital lead: who owns budget</text>
+<rect x="1048" y="262" width="448" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1068" y="298" font-weight="700">3 Specific first message</text>
+<text x="1068" y="332" font-size="16" opacity=".75">One real observation, a useful</text>
+<text x="1068" y="356" font-size="16" opacity=".75">offer, a small ask. No fake hooks</text>
+<rect x="104" y="452" width="448" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="124" y="488" font-weight="700">4 Show a creator direction</text>
+<text x="124" y="522" font-size="16" opacity=".75">Niches, tiers, cities, languages;</text>
+<text x="124" y="546" font-size="16" opacity=".75">examples marked indicative</text>
+<rect x="576" y="452" width="448" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="596" y="488" font-weight="700">5 Handle objections</text>
+<text x="596" y="522" font-size="16" opacity=".75">In-house, tried before, too</text>
+<text x="596" y="546" font-size="16" opacity=".75">costly: answer honestly</text>
+<rect x="1048" y="452" width="448" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="1068" y="488" font-weight="700">6 Book discovery meeting</text>
+<text x="1068" y="522" font-size="16" opacity=".75">Agenda, questions, summary in</text>
+<text x="1068" y="546" font-size="16" opacity=".75">a day, then the proposal</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

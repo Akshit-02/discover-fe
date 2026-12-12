@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Structure of a client-facing influencer campaign report: objective recap, executive summary, campaign overview, creator-wise results, content performance, traffic and conversions, budget utilisation, learnings and recommendations, with data sources and dates in an appendix</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">The client-facing influencer campaign report</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Report against what was agreed, define every metric, and end with decisions.</text>
+<rect x="80" y="186" width="1440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="186" width="1440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="220" font-size="20" font-weight="700" fill="#202124">CAMPAIGN REPORT · ONE STRUCTURE FOR EVERY CLIENT</text>
+<g fill="#202124" font-size="20">
+<rect x="104" y="262" width="320" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="124" y="298" font-weight="700">1 Objective recap</text>
+<text x="124" y="332" font-size="16" opacity=".75">KPIs and targets from</text>
+<text x="124" y="356" font-size="16" opacity=".75">the signed proposal</text>
+<rect x="448" y="262" width="320" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="468" y="298" font-weight="700">2 Executive summary</text>
+<text x="468" y="332" font-size="16" opacity=".75">One page: result vs target,</text>
+<text x="468" y="356" font-size="16" opacity=".75">spend, learnings, next steps</text>
+<rect x="792" y="262" width="320" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="812" y="298" font-weight="700">3 Creator-wise results</text>
+<text x="812" y="332" font-size="16" opacity=".75">Views, reach, interactions,</text>
+<text x="812" y="356" font-size="16" opacity=".75">clicks, orders, cost per</text>
+<text x="812" y="380" font-size="16" opacity=".75">1,000 views and per order</text>
+<rect x="1136" y="262" width="360" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1156" y="298" font-weight="700">4 Content performance</text>
+<text x="1156" y="332" font-size="16" opacity=".75">Top and bottom posts,</text>
+<text x="1156" y="356" font-size="16" opacity=".75">formats, hooks and</text>
+<text x="1156" y="380" font-size="16" opacity=".75">comment themes</text>
+<rect x="104" y="452" width="320" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="124" y="488" font-weight="700">5 Traffic and sales</text>
+<text x="124" y="522" font-size="16" opacity=".75">UTM sessions, code orders,</text>
+<text x="124" y="546" font-size="16" opacity=".75">attribution limits stated</text>
+<rect x="448" y="452" width="320" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="468" y="488" font-weight="700">6 Budget utilisation</text>
+<text x="468" y="522" font-size="16" opacity=".75">Approved vs spent by line,</text>
+<text x="468" y="546" font-size="16" opacity=".75">every variance explained</text>
+<rect x="792" y="452" width="320" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="812" y="488" font-weight="700">7 Learnings</text>
+<text x="812" y="522" font-size="16" opacity=".75">What worked, what didn't,</text>
+<text x="812" y="546" font-size="16" opacity=".75">facts vs hypotheses</text>
+<rect x="1136" y="452" width="360" height="166" fill="#F36B4A" fill-opacity=".14" stroke="#202124" stroke-width="2"/>
+<text x="1156" y="488" font-weight="700">8 Recommendations</text>
+<text x="1156" y="522" font-size="16" opacity=".75">Keep, change, test, with</text>
+<text x="1156" y="546" font-size="16" opacity=".75">budget and timeline</text>
+<text x="1156" y="590" font-size="14" opacity=".6">Appendix: sources and pull dates</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

@@ -245,7 +245,8 @@ export const influencerCampaignChecklist: BlogPost = {
       { type: "heading", text: "Who does what: campaign responsibility table", id: "responsibility-table" },
       {
         type: "paragraph",
-        text: "A RACI table assigns each task a Responsible person (does the work), an Accountable person (signs off), and people who are Consulted or Informed. Here is a starting version for a brand-run influencer campaign. If an agency runs execution, it typically takes over most \"R\" entries from the brand marketer while the brand keeps the \"A\".",
+        text: "A RACI table assigns each task a Responsible person (does the work), an Accountable person (signs off), and people who are Consulted or Informed. Here is a starting version for a brand-run influencer campaign. If an agency runs execution, it typically takes over most \"R\" entries from the brand marketer while the brand keeps the \"A\". Agencies can turn the research rows into an internal influencer research SOP for their own team.",
+        links: [{ text: "influencer research SOP", href: "/blog/influencer-research-sop-for-agencies" }],
       },
       {
         type: "table",

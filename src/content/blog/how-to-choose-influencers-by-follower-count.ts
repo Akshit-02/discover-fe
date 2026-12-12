@@ -218,8 +218,11 @@ export const chooseInfluencersByFollowerCount: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Fill the factual columns first, then score the judgement columns with a teammate so one person's taste doesn't decide the list. Track what each creator actually delivered after the campaign so your next comparison starts from real numbers; our guide to influencer marketing KPIs explains which ones to record.",
-      links: [{ text: "influencer marketing KPIs", href: "/blog/influencer-marketing-kpis" }],
+      text: "Fill the factual columns first, then score the judgement columns with a teammate so one person's taste doesn't decide the list. Track what each creator actually delivered after the campaign so your next comparison starts from real numbers; our guide to influencer marketing KPIs explains which ones to record. Agencies taking this sheet to a client can use our client-ready influencer shortlist template, which adds budget, backup and approval fields.",
+      links: [
+        { text: "influencer marketing KPIs", href: "/blog/influencer-marketing-kpis" },
+        { text: "client-ready influencer shortlist template", href: "/blog/influencer-shortlist-template-for-agencies" },
+      ],
     },
     {
       type: "cta",

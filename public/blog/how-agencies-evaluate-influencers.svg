@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Agency influencer evaluation in four layers: fit (niche, audience geography, language), performance (engagement quality, median views, posting frequency), risk (brand safety, disclosure, authenticity signals) and commercials (deliverables and price), combined into a weighted scorecard before a creator is recommended to the client</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Evaluating influencers before the client sees them</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Four layers, one weighted score, and written evidence behind every number.</text>
+<rect x="80" y="186" width="1440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="186" width="1440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="220" font-size="20" font-weight="700" fill="#202124">AGENCY EVALUATION · BEFORE THE CLIENT DECK</text>
+<g fill="#202124" font-size="20">
+<rect x="104" y="262" width="326" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="124" y="298" font-weight="700">1 Fit</text>
+<text x="124" y="332" font-size="16" opacity=".75">Niche and content</text>
+<text x="124" y="356" font-size="16" opacity=".75">relevance, audience</text>
+<text x="124" y="380" font-size="16" opacity=".75">geography, language</text>
+<rect x="454" y="262" width="326" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="474" y="298" font-weight="700">2 Performance</text>
+<text x="474" y="332" font-size="16" opacity=".75">Median views, likes,</text>
+<text x="474" y="356" font-size="16" opacity=".75">engagement quality,</text>
+<text x="474" y="380" font-size="16" opacity=".75">posting frequency</text>
+<rect x="804" y="262" width="326" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="824" y="298" font-weight="700">3 Risk</text>
+<text x="824" y="332" font-size="16" opacity=".75">Brand safety, disclosure</text>
+<text x="824" y="356" font-size="16" opacity=".75">history, authenticity</text>
+<text x="824" y="380" font-size="16" opacity=".75">signals (with limits)</text>
+<rect x="1154" y="262" width="326" height="170" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1174" y="298" font-weight="700">4 Commercials</text>
+<text x="1174" y="332" font-size="16" opacity=".75">Deliverable fit, quote</text>
+<text x="1174" y="356" font-size="16" opacity=".75">against same scope,</text>
+<text x="1174" y="380" font-size="16" opacity=".75">cost per 1,000 views</text>
+<rect x="104" y="452" width="680" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="124" y="488" font-weight="700">Weighted scorecard</text>
+<text x="124" y="522" font-size="16" opacity=".75">Score each criterion 1 to 5, weight by the client&#x27;s</text>
+<text x="124" y="546" font-size="16" opacity=".75">objective, record one line of evidence per score,</text>
+<text x="124" y="570" font-size="16" opacity=".75">keep brand safety as a pass or fail gate</text>
+<rect x="808" y="452" width="688" height="166" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="828" y="488" font-weight="700">Before recommending</text>
+<text x="828" y="522" font-size="16" opacity=".75">Request dated Insights screenshots, flag concerns</text>
+<text x="828" y="546" font-size="16" opacity=".75">to the client, label each creator: primary,</text>
+<text x="828" y="570" font-size="16" opacity=".75">backup, hold or reject</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

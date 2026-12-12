@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Five simultaneous influencer campaigns flowing through one agency operating system: standard intake, a named owner per campaign, a shared calendar, creator status stages from shortlisted to paid, and a weekly operations review</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Five campaigns, one operating system</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Same intake, one owner each, one calendar, one set of creator stages, one weekly review.</text>
+<g font-size="16" fill="#202124">
+<rect x="80" y="186" width="300" height="56" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="100" y="220">Diwali jewellery · AM 1</text>
+<rect x="80" y="254" width="300" height="56" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="100" y="288">Kochi café opening · AM 1</text>
+<rect x="80" y="322" width="300" height="56" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="100" y="356">Fitness app regional · AM 2</text>
+<rect x="80" y="390" width="300" height="56" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="100" y="424">Skincare serum launch · AM 2</text>
+<rect x="80" y="458" width="300" height="56" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="100" y="492">Electronics always-on · AM 1</text>
+</g>
+<path d="M392 350 H452" stroke="#202124" stroke-width="3"/>
+<path d="M452 340 L470 350 L452 360 Z" fill="#202124"/>
+<rect x="484" y="186" width="1036" height="328" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="484" y="186" width="1036" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="508" y="220" font-size="20" font-weight="700" fill="#202124">AGENCY OPERATING SYSTEM</text>
+<g fill="#202124" font-size="20">
+<rect x="508" y="258" width="236" height="110" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="526" y="292" font-weight="700">1 Intake</text>
+<text x="526" y="322" font-size="16" opacity=".75">Same form for</text>
+<text x="526" y="344" font-size="16" opacity=".75">every campaign</text>
+<rect x="760" y="258" width="236" height="110" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="778" y="292" font-weight="700">2 One owner</text>
+<text x="778" y="322" font-size="16" opacity=".75">Named, accountable,</text>
+<text x="778" y="344" font-size="16" opacity=".75">knows the status</text>
+<rect x="1012" y="258" width="236" height="110" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1030" y="292" font-weight="700">3 One calendar</text>
+<text x="1030" y="322" font-size="16" opacity=".75">All milestones and</text>
+<text x="1030" y="344" font-size="16" opacity=".75">client dependencies</text>
+<rect x="1264" y="258" width="232" height="110" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1282" y="292" font-weight="700">4 Change log</text>
+<text x="1282" y="322" font-size="16" opacity=".75">Scope, dates, fees,</text>
+<text x="1282" y="344" font-size="16" opacity=".75">client approval</text>
+<rect x="508" y="384" width="988" height="110" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="526" y="418" font-weight="700">5 Creator status stages</text>
+<text x="526" y="452" font-size="16" opacity=".75">Shortlisted › Contacted › Negotiating › Contracted › Product shipped › Draft received ›</text>
+<text x="526" y="476" font-size="16" opacity=".75">Approved › Live (disclosure checked) › Reported › Paid</text>
+</g>
+<rect x="80" y="546" width="1440" height="80" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<text x="104" y="580" font-size="20" font-weight="700" fill="#202124">Weekly operations review</text>
+<text x="104" y="608" font-size="16" fill="#202124" opacity=".75">14-day calendar scan · exceptions by campaign · workload vs available hours · escalations and changes · quality and disclosure · actions</text>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

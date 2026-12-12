@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Influencer marketing agency pricing: choose a model (project fee, retainer, campaign fee, percentage of spend or hybrid), calculate delivery cost from hours by role, overhead and tools, then set price as cost divided by one minus target margin</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Pricing an influencer marketing agency</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">No standard market rate. Price from your own delivery cost. All figures illustrative.</text>
+<g fill="#202124">
+<rect x="80" y="186" width="440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="80" y="186" width="440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="220" font-size="20" font-weight="700">1 CHOOSE A MODEL</text>
+<g font-size="18" opacity=".8">
+<text x="104" y="282">Fixed project fee</text>
+<text x="104" y="322">Monthly retainer</text>
+<text x="104" y="362">Campaign management fee</text>
+<text x="104" y="402">Percentage of creator spend</text>
+<text x="104" y="442">Pass-through + agency fee</text>
+<text x="104" y="482">UGC production charges</text>
+<text x="104" y="522">Hybrid with performance bonus</text>
+</g>
+<rect x="580" y="186" width="440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="580" y="186" width="440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="604" y="220" font-size="20" font-weight="700">2 CALCULATE COST</text>
+<g font-size="18" opacity=".8">
+<text x="604" y="282">Hours by role</text>
+<text x="604" y="312">x loaded hourly cost</text>
+<text x="604" y="362">+ overhead allocation</text>
+<text x="604" y="412">+ tools and research credits</text>
+<text x="604" y="462">+ working capital if you</text>
+<text x="604" y="490">front creator payments</text>
+</g>
+<rect x="604" y="540" width="392" height="70" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="624" y="583" font-size="18" font-weight="700">Example cost: ₹97,774</text>
+<rect x="1080" y="186" width="440" height="456" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<rect x="1080" y="186" width="440" height="52" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="1104" y="220" font-size="20" font-weight="700">3 SET THE PRICE</text>
+<text x="1104" y="292" font-size="22" font-weight="700">Price = cost ÷ (1 − margin)</text>
+<g font-size="18" opacity=".8">
+<text x="1104" y="342">₹97,774 ÷ 0.65 ≈ ₹1,50,000</text>
+<text x="1104" y="392">Planned margin: 34.8%</text>
+<text x="1104" y="442">With a 30% hours overrun:</text>
+<text x="1104" y="470">margin falls to 15.5%</text>
+</g>
+<rect x="1104" y="540" width="392" height="70" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1124" y="583" font-size="18" font-weight="700">Changes go through a written CR</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>

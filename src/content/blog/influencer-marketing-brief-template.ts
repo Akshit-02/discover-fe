@@ -143,8 +143,9 @@ export const influencerBriefTemplate: BlogPost = {
       },
       {
         type: "paragraph",
-        text: "From there, build a shortlist with more names than you need, since some creators will decline or quote above budget. How to shortlist influencers for a brand campaign walks through scoring and comparing candidates, and how to find the right influencers for your brand in India covers the search methods themselves. Briefing YouTube creators instead? How to find YouTube influencers in India covers that platform.",
+        text: "From there, build a shortlist with more names than you need, since some creators will decline or quote above budget. How to shortlist influencers for a brand campaign walks through scoring and comparing candidates, and how to find the right influencers for your brand in India covers the search methods themselves. Briefing YouTube creators instead? How to find YouTube influencers in India covers that platform. Working on behalf of a client? Our guide to building creator shortlists for client campaigns adds the agency steps: competitor exclusions, client feedback rounds and backups.",
         links: [
+          { text: "building creator shortlists for client campaigns", href: "/blog/influencer-shortlist-for-agencies" },
           { text: "How to shortlist influencers for a brand campaign", href: "https://www.kudozz.in/blog/influencer-shortlist" },
           { text: "how to find the right influencers for your brand in India", href: "https://www.kudozz.in/blog/find-indian-influencers" },
           { text: "How to find YouTube influencers in India", href: "/blog/how-to-find-youtube-influencers-in-india" },

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">A 48-hour pitch research plan: decode the brief, set creator criteria, build a longlist with filters, run a five-minute check on each profile, then present indicative creators with alternatives, subject to availability and final vetting</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="100" font-size="34" font-weight="700" fill="#202124">Finding creators for a client pitch in 48 hours</text>
+<text x="80" y="144" font-size="20" fill="#202124" opacity=".65">Time-box each stage so research leaves room to write the proposal.</text>
+<g fill="#202124">
+<rect x="80" y="230" width="272" height="230" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<rect x="80" y="230" width="272" height="44" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="100" y="259" font-size="16" font-weight="700" fill="#F36B4A">0–2 hrs</text>
+<text x="100" y="320" font-size="20" font-weight="700">1 Decode brief</text>
+<text x="100" y="362" font-size="16" opacity=".75">Objective, audience,</text>
+<text x="100" y="386" font-size="16" opacity=".75">cities, budget signal</text>
+<rect x="372" y="230" width="272" height="230" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<rect x="372" y="230" width="272" height="44" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="392" y="259" font-size="16" font-weight="700" fill="#F36B4A">2–8 hrs</text>
+<text x="392" y="320" font-size="20" font-weight="700">2 Set criteria</text>
+<text x="392" y="362" font-size="16" opacity=".75">3–4 creator categories,</text>
+<text x="392" y="386" font-size="16" opacity=".75">niche, band, language</text>
+<rect x="664" y="230" width="272" height="230" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<rect x="664" y="230" width="272" height="44" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="684" y="259" font-size="16" font-weight="700" fill="#F36B4A">8–16 hrs</text>
+<text x="684" y="320" font-size="20" font-weight="700">3 Longlist</text>
+<text x="684" y="362" font-size="16" opacity=".75">Filters plus competitor</text>
+<text x="684" y="386" font-size="16" opacity=".75">and location-tag finds</text>
+<rect x="956" y="230" width="272" height="230" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<rect x="956" y="230" width="272" height="44" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="976" y="259" font-size="16" font-weight="700" fill="#F36B4A">16–24 hrs</text>
+<text x="976" y="320" font-size="20" font-weight="700">4 Five-minute check</text>
+<text x="976" y="362" font-size="16" opacity=".75">Recent views, fit,</text>
+<text x="976" y="386" font-size="16" opacity=".75">comments, disclosure</text>
+<rect x="1248" y="230" width="272" height="230" fill="#FFFFFF" stroke="#202124" stroke-width="2"/>
+<rect x="1248" y="230" width="272" height="44" fill="#FFF7F1" stroke="#202124" stroke-width="2"/>
+<text x="1268" y="259" font-size="16" font-weight="700" fill="#F36B4A">24–48 hrs</text>
+<text x="1268" y="320" font-size="20" font-weight="700">5 Present</text>
+<text x="1268" y="362" font-size="16" opacity=".75">6–10 indicative creators,</text>
+<text x="1268" y="386" font-size="16" opacity=".75">each with an alternative</text>
+<rect x="80" y="510" width="1440" height="80" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="104" y="560" font-size="20" font-weight="700">On the slide: "Indicative creators, subject to availability, commercial agreement and final vetting"</text>
+</g>
+<text x="80" y="676" font-size="16" fill="#202124" opacity=".65">discover.kudozz.in</text>
+</svg>
