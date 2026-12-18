@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">A product range split into three buyer groups, each with its own creator search and list, then combined into one balanced shortlist after checking for overlap</title>
+<rect width="1600" height="700" fill="#FFF7F1"/>
+<text x="80" y="120" font-size="44" font-weight="700" fill="#202124">One range, separate searches, one shortlist</text>
+<text x="80" y="172" font-size="26" fill="#202124" opacity=".65">Group products by buyer before you look for creators.</text>
+<rect x="80" y="250" width="320" height="280" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="106" y="316" font-size="34" font-weight="700" fill="#202124">1 Group</text>
+<text x="106" y="384" font-size="27" fill="#202124">Products that share</text>
+<text x="106" y="426" font-size="27" fill="#202124">a buyer go together</text>
+<text x="410" y="402" font-size="36" font-weight="700" fill="#F36B4A">→</text>
+<rect x="453" y="250" width="320" height="280" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="479" y="316" font-size="34" font-weight="700" fill="#202124">2 Search</text>
+<text x="479" y="384" font-size="27" fill="#202124">One set of filters</text>
+<text x="479" y="426" font-size="27" fill="#202124">per buyer group</text>
+<text x="783" y="402" font-size="36" font-weight="700" fill="#F36B4A">→</text>
+<rect x="826" y="250" width="320" height="280" fill="#FFFFFF" stroke="#202124" stroke-width="3"/>
+<text x="852" y="316" font-size="34" font-weight="700" fill="#202124">3 List</text>
+<text x="852" y="384" font-size="27" fill="#202124">Primary picks and</text>
+<text x="852" y="426" font-size="27" fill="#202124">backups per group</text>
+<text x="1156" y="402" font-size="36" font-weight="700" fill="#F36B4A">→</text>
+<rect x="1199" y="250" width="320" height="280" fill="#F36B4A" stroke="#202124" stroke-width="3"/>
+<text x="1225" y="316" font-size="34" font-weight="700" fill="#202124">4 Balance</text>
+<text x="1225" y="384" font-size="27" fill="#202124">Check overlap, cost</text>
+<text x="1225" y="426" font-size="27" fill="#202124">and repeated styles</text>
+</svg>

@@ -1,0 +1,26 @@
+# Kudozz Influencer Discovery
+
+> Kudozz Influencer Discovery is a web tool for finding Instagram creators in India. Brands and agencies search and filter creators, review performance metrics, save shortlists and unlock available contact details with credits.
+
+Website: https://discover.kudozz.in/ · Operated by Kudozz Studios Private Limited · Contact: connect@kudozz.in
+
+## What it does
+- Search by name, @username or follower range (free)
+- Advanced filters: niche, state, city, language, gender, minimum engagement rate, minimum average views and likes, posting frequency, email or phone on file
+- Creator profiles with engagement and activity metrics
+- Lists for shortlisting, up to 50 creators each
+- Email and phone reveal where a contact is on file
+
+## What it does not do
+- It covers Instagram creators in India only, not YouTube or TikTok
+- It does not run outreach, contracts, payments or campaign reporting
+- It does not provide audience demographics or exports
+
+## Pricing
+No subscription. New accounts get 30 free credits valid for 30 days. One-time credit packs are listed on the website.
+
+## Managed campaigns
+For campaigns planned and run by a team, see the Kudozz agency: https://www.kudozz.in/services/influencer-marketing
+
+## Guides
+https://discover.kudozz.in/blog

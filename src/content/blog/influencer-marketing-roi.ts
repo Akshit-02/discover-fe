@@ -293,6 +293,11 @@ export const influencerMarketingRoi: BlogPost = {
       label: "Influencer campaign report (one row per creator)",
       text: "Campaign: ________   Objective (sales / awareness / content): ________   Dates: ________\nAttribution window: ___ days   Revenue basis: delivered & non-returned orders   Margin basis: contribution margin\n\nCreator | Handle | Deliverables | Fee (₹) | Product + shipping (₹) | Other costs (₹) | Total cost (₹) | Views | Reach | Engagements | Link clicks | Code orders | Delivered orders | Net revenue (₹) | Contribution (₹) | CPM (₹) | CPE (₹) | CPA (₹) | ROAS | ROI (%) | Usable assets | Notes\n\nTotals row: ________\nNot captured (state plainly): view-through sales, WhatsApp shares, marketplace sales without attribution, repeat purchases\nEstimated content value (separate, with source of quote): ________\nWhat we'd change next time: ________",
     },
+    {
+      type: "paragraph",
+      text: "If the same campaign also feeds UGC ads and your own social accounts, several reports may claim one order. Our parent site explains how to measure combined influencer, UGC and social media ROI.",
+      links: [{ text: "combined influencer, UGC and social media ROI", href: "https://www.kudozz.in/blog/influencer-ugc-social-media-roi" }],
+    },
     { type: "heading", text: "Common influencer marketing measurement mistakes", id: "common-mistakes" },
     {
       type: "list",

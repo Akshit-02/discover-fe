@@ -283,6 +283,11 @@ export const influencersForProductLaunch: BlogPost = {
         label: "Influencer product launch checklist",
         text: "PRODUCT LAUNCH INFLUENCER CHECKLIST\nLaunch date (T): ____  Product: ____  Channels: website / marketplace / quick-commerce\n\nPLANNING (T-8 to T-6)\n[ ] One primary objective written with a number and date\n[ ] Target buyer: age, cities, languages, where they shop\n[ ] Core and adjacent creator niches chosen\n[ ] Tier mix and budget agreed internally\n[ ] Long list built (30-50 creators), shortlist cut, 2-3 backups per launch-day slot\n[ ] Audience Insights screenshots requested from shortlisted creators\n\nAGREEMENTS AND SEEDING (T-5 to T-3)\n[ ] Paid creators confirmed: deliverables, fee, dates, usage rights, exclusivity\n[ ] Embargo date/time and pre-embargo rules in writing\n[ ] Disclosure requirement (ASCI label + Instagram paid partnership) in every agreement and seeding note\n[ ] Seeding kits shipped with enough time for real use\n[ ] Unique UTM link and discount code issued per creator\n[ ] One-page and full briefs sent; separate brief per creator role\n\nPRE-LAUNCH (T-2 to T-1)\n[ ] Drafts received, reviewed and approved (claims, label, link, code, embargo)\n[ ] Stock confirmed in every city creators' audiences live in\n[ ] Product pages live and checked on every channel\n[ ] Posting times confirmed with each creator\n\nLAUNCH WEEK (T)\n[ ] Posts live in planned slots; backups ready\n[ ] Comments and DMs monitored; questions answered\n[ ] Stock and site checked daily\n\nPOST-LAUNCH (T+1 to T+4)\n[ ] Best content reshared or boosted (where rights allow)\n[ ] Insights screenshots collected from every creator\n[ ] Orders pulled by link and code\n[ ] Post-launch report shared; creators shortlisted for ongoing work",
       },
+    {
+      type: "paragraph",
+      text: "If the launch covers a range and not one product, see how to shortlist creators for several products at once.",
+      links: [{ text: "shortlist creators for several products at once", href: "/blog/influencer-shortlist-multi-product-campaign" }],
+    },
       { type: "heading", text: "Common mistakes when finding influencers for a launch", id: "common-mistakes" },
       {
         type: "list",

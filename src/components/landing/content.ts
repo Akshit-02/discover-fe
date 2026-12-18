@@ -15,7 +15,7 @@ export const PRODUCT_DEFINITION = `${APP_NAME} is an Instagram creator discovery
 export const META = {
   title: "Influencer Discovery Tool in India | Kudozz",
   description:
-    "Find Instagram influencers in India by niche, followers, city, language and engagement. Evaluate creator metrics, build shortlists and unlock contacts with credits. Start free.",
+    "Find Instagram influencers in India by niche, followers, city, language and engagement. Compare metrics, build shortlists and start with 30 free credits.",
   ogTitle: "Influencer Discovery Tool for Brands & Agencies in India | Kudozz",
   ogDescription:
     "Search Instagram creators by niche, followers, location, language and engagement. Shortlist the right fit and unlock contact details only when you need them.",

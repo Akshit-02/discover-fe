@@ -241,6 +241,11 @@ export const discoveryToolsVsManualResearchAgencies: BlogPost = {
         { text: "organise creator lists by client and campaign", href: "/blog/organise-influencer-lists-for-agencies" },
       ],
     },
+    {
+      type: "paragraph",
+      text: "Brands reading this may be facing a different choice: whether to hire an agency at all. Discovery software finds creators but does not run the campaign, and this comparison of an influencer agency, marketplace and platform sets out when each one fits.",
+      links: [{ text: "influencer agency, marketplace and platform", href: "https://www.kudozz.in/blog/influencer-marketing-platforms" }],
+    },
     { type: "heading", text: "Common mistakes", id: "common-mistakes" },
     {
       type: "list",

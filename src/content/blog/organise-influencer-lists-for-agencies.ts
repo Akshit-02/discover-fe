@@ -164,6 +164,11 @@ export const organiseInfluencerListsForAgencies: BlogPost = {
         "Approved lists: keep them as a record, but recheck creators before reusing them for a new campaign.",
       ],
     },
+    {
+      type: "paragraph",
+      text: "For the recheck itself, including what to retire and why, see how to clean up outdated creator records.",
+      links: [{ text: "clean up outdated creator records", href: "/blog/how-to-maintain-influencer-database" }],
+    },
     { type: "heading", text: "Access and collaboration inside the agency", id: "access-and-collaboration" },
     {
       type: "paragraph",

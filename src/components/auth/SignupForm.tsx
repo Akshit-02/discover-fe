@@ -1,11 +1,13 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { EnvelopeSimple, LockSimple, ShieldCheck, UserCircle } from "@phosphor-icons/react";
 import { autoSignIn, confirmSignUp, resendSignUpCode, signIn, signUp } from "aws-amplify/auth";
 import { DEFAULT_AUTHED_ROUTE } from "@/config/routes";
+import { trackEvent } from "@/lib/analytics";
+import { SIGNUP_CREDITS, SIGNUP_CREDIT_DAYS } from "@/lib/constants/credits";
 import { authErrorMessage } from "@/lib/utils/authErrors";
 import AuthLayout from "./AuthLayout";
 import { AuthButton, AuthField, linkClass } from "./fields";
@@ -25,7 +27,15 @@ const SignupForm = () => {
   const [formError, setFormError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
+  const started = useRef(false);
+
   const username = email.trim().toLowerCase();
+
+  const trackStart = () => {
+    if (started.current) return;
+    started.current = true;
+    trackEvent("sign_up_form_start");
+  };
 
   const validate = () => {
     const next: typeof errors = {};
@@ -51,8 +61,12 @@ const SignupForm = () => {
           autoSignIn: true,
         },
       });
+      trackEvent("sign_up_submit");
       if (nextStep.signUpStep === "CONFIRM_SIGN_UP") setStep("verify");
-      else router.replace(DEFAULT_AUTHED_ROUTE);
+      else {
+        trackEvent("sign_up", { method: "email" });
+        router.replace(DEFAULT_AUTHED_ROUTE);
+      }
     } catch (error) {
       setFormError(authErrorMessage(error));
     } finally {
@@ -66,6 +80,7 @@ const SignupForm = () => {
     setLoading(true);
     try {
       const { nextStep } = await confirmSignUp({ username, confirmationCode: code });
+      trackEvent("sign_up", { method: "email" });
       try {
         if (nextStep.signUpStep === "COMPLETE_AUTO_SIGN_IN") await autoSignIn();
         else await signIn({ username, password });
@@ -121,7 +136,7 @@ const SignupForm = () => {
           Start discovering <em className="italic text-coral">creators</em>
         </>
       }
-      subtitle="Create your account and find relevant influencers for your next campaign."
+      subtitle={`Create a free account to search Instagram creators in India. You get ${SIGNUP_CREDITS} free credits, valid for ${SIGNUP_CREDIT_DAYS} days.`}
       footer={
         <>
           Already have an account?{" "}
@@ -131,7 +146,7 @@ const SignupForm = () => {
         </>
       }
     >
-      <form onSubmit={handleSignup} noValidate aria-busy={loading}>
+      <form onSubmit={handleSignup} onChange={trackStart} noValidate aria-busy={loading}>
         {formError && (
           <div className="mb-5">
             <FormAlert message={formError} />

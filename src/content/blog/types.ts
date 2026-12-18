@@ -44,6 +44,11 @@ export type BlogPost = {
   publishedAt: string;
   /** Only set when the content is genuinely revised. */
   updatedAt?: string;
+  /**
+   * Set when the same article is also published on kudozz.in and that copy should rank. The page stays live here, but
+   * its canonical points there and it leaves the sitemap.
+   */
+  canonicalUrl?: string;
   readingTime: string;
   primaryKeyword: string;
   keywords: string[];

@@ -223,6 +223,11 @@ export const influencerDatabaseForAgencies: BlogPost = {
         { text: "comparing creators by follower count", href: "/blog/how-to-choose-influencers-by-follower-count" },
       ],
     },
+    {
+      type: "paragraph",
+      text: "If the database is already messy, work through our guide to refreshing an influencer database before you add more names.",
+      links: [{ text: "refreshing an influencer database", href: "/blog/how-to-maintain-influencer-database" }],
+    },
     { type: "heading", text: "Handling creator contact details responsibly", id: "privacy-and-contact-data" },
     {
       type: "paragraph",

@@ -91,6 +91,11 @@ export const influencersForEcommerceBrands: BlogPost = {
       type: "paragraph",
       text: "Your easiest early wins are often people who already buy from you. Check who tags your store, who reviews you with photos, and which customers have a decent following. Then look at who tags your two or three closest competitors and which creators comment on their posts. These creators have already shown they care about your category.",
     },
+    {
+      type: "paragraph",
+      text: "Promoting several products with different buyers? Run one search for each group, as explained in our guide to building a creator shortlist for a multi-product campaign.",
+      links: [{ text: "creator shortlist for a multi-product campaign", href: "/blog/influencer-shortlist-multi-product-campaign" }],
+    },
     { type: "subheading", text: "2. Search by product niche, not just 'lifestyle'" },
     {
       type: "paragraph",
@@ -237,6 +242,11 @@ export const influencersForEcommerceBrands: BlogPost = {
         "Let them choose which new products to feature; forced picks show.",
         "Agree rights and renewal terms upfront so you are not renegotiating every month.",
       ],
+    },
+    {
+      type: "paragraph",
+      text: "Before you decide how many creators to book, check what your margins allow. The Kudozz guide to setting a D2C marketing budget includes a worksheet for the ceiling and the channel split.",
+      links: [{ text: "setting a D2C marketing budget", href: "https://www.kudozz.in/blog/d2c-marketing-budget" }],
     },
     { type: "heading", text: "Common mistakes ecommerce brands make with influencers", id: "common-mistakes" },
     {

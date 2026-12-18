@@ -9,15 +9,12 @@ import {
   REGISTER,
   REHYDRATE,
 } from "redux-persist";
-import { Amplify } from "aws-amplify";
-import awsExports from "../../aws-export";
+import "@/lib/amplify";
 import storage from "./storage";
 import userDetailsSlice from "./slices/userDetailsSlice";
 import creatorsSlice from "./slices/creatorsSlice";
 import listsSlice from "./slices/listsSlice";
 import creditsSlice from "./slices/creditsSlice";
-
-Amplify.configure(awsExports, { ssr: true });
 
 const rootReducer = combineReducers({
   userDetails: userDetailsSlice,

@@ -31,7 +31,7 @@ export function generateMetadata({ params }: Props): Metadata {
     description,
     keywords: post.keywords,
     authors: [{ name: post.author.name, url: post.author.url }],
-    alternates: { canonical: url },
+    alternates: { canonical: post.canonicalUrl ?? url },
     robots: { index: true, follow: true },
     openGraph: {
       type: "article",
